@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://jmsasieta.github.io/sitemap.xml

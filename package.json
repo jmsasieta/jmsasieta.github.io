@@ -1,0 +1,10 @@
+{
+  "name": "jose-maria-sasieta-portfolio",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "python3 -m http.server 4173",
+    "check": "node --check app.js && node scripts/check-content.mjs",
+    "build": "node scripts/build.mjs"
+  }
+}
