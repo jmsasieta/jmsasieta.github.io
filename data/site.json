@@ -1,0 +1,15 @@
+{
+  "contactEmail": "jmsasieta@gmail.com",
+  "analyticsWebsiteId": "",
+  "heroImage": "assets/artworks/paisaje.jpg",
+  "heroImageAlt": {
+    "es": "Paisaje, pintura al óleo de José María Sasieta con cielo azul y colinas verdes",
+    "eu": "Paisaia, José María Sasietaren olio-pintura, zeru urdinarekin eta muino berdeekin",
+    "en": "Landscape, an oil painting by José María Sasieta with a blue sky and green hills"
+  },
+  "bio": {
+    "es": "José María Sasieta (Zumarraga, 1955) es un artista que trabaja desde Donostia. Su obra abarca pintura, dibujo y escultura; en sus esculturas combina formas figurativas con hierro, cerámica y bronce.",
+    "eu": "José María Sasieta (Zumarraga, 1955) Donostian lan egiten duen artista da. Pintura, marrazkia eta eskultura lantzen ditu; eskulturetan forma figuratiboak eta burdina, zeramika nahiz brontzea uztartzen ditu.",
+    "en": "José María Sasieta (born in Zumarraga in 1955) is an artist working from Donostia. His work spans painting, drawing, and sculpture; his sculptures combine figurative forms with iron, ceramic, and bronze."
+  }
+}

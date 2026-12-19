@@ -1,0 +1,91 @@
+[
+  {
+    "id": "paisaje",
+    "title": {
+      "es": "Paisaje",
+      "eu": "Paisaia",
+      "en": "Landscape"
+    },
+    "category": "painting",
+    "medium": {
+      "es": "Óleo sobre lienzo",
+      "eu": "Olio-pintura mihise gainean",
+      "en": "Oil on canvas"
+    },
+    "dimensions": "30 × 40 cm",
+    "image": "assets/artworks/paisaje.jpg",
+    "alt": {
+      "es": "Paisaje, óleo con cielo azul y colinas verdes",
+      "eu": "Paisaia, zeru urdina eta muino berdeak dituen olio-pintura",
+      "en": "Landscape, an oil painting with a blue sky and green hills"
+    },
+    "description": {
+      "es": "Óleo de pincelada enérgica y color intenso. Los azules del cielo y del agua se encuentran con verdes y tonos tierra; el paisaje sugiere movimiento y una calma contemplativa.",
+      "eu": "Pintzelkada biziak eta kolore indartsuak dituen olio-pintura. Zeruko eta uretako urdinak berdeekin eta lur koloreekin elkartzen dira; paisaiak mugimendua eta lasaitasun kontenplatiboa iradokitzen ditu.",
+      "en": "An oil painting with energetic brushwork and vivid colour. Blues in the sky and water meet greens and earthy tones, suggesting movement and a contemplative calm."
+    },
+    "order": 1
+  },
+  {
+    "id": "calas",
+    "title": {
+      "es": "Calas",
+      "eu": "Kala-loreak",
+      "en": "Calla Lilies"
+    },
+    "category": "sculpture",
+    "medium": {
+      "es": "Hierro y cerámica",
+      "eu": "Burdina eta zeramika",
+      "en": "Iron and ceramic"
+    },
+    "dimensions": {
+      "es": "60 cm de alto",
+      "eu": "60 cm-ko altuera",
+      "en": "60 cm high"
+    },
+    "image": "assets/artworks/calas.jpg",
+    "alt": {
+      "es": "Fotografía de la escultura Calas, de hierro y cerámica",
+      "eu": "Kala-loreak eskulturaren argazkia, burdinaz eta zeramikaz egina",
+      "en": "Photograph of Calla Lilies, a sculpture in iron and ceramic"
+    },
+    "description": {
+      "es": "Dos formas cerámicas claras coronan largos tallos de hierro sobre una base compacta. La verticalidad y el contraste de materiales evocan flores que se alzan con ligereza.",
+      "eu": "Zeramikazko bi forma argi burdinazko zurtoin luzeen gainean daude, oinarri trinko batean. Bertikaltasunak eta materialen kontrasteak arin altxatzen diren loreak ekartzen dituzte gogora.",
+      "en": "Two pale ceramic forms crown long iron stems on a compact base. Their height and the contrast of materials evoke flowers rising with a sense of lightness."
+    },
+    "order": 2
+  },
+  {
+    "id": "pajaro-sobre-animal",
+    "title": {
+      "es": "Pájaro sobre animal",
+      "eu": "Txoria animaliaren gainean",
+      "en": "Bird on an Animal"
+    },
+    "category": "sculpture",
+    "medium": {
+      "es": "Bronce",
+      "eu": "Brontzea",
+      "en": "Bronze"
+    },
+    "dimensions": {
+      "es": "35 cm de alto",
+      "eu": "35 cm-ko altuera",
+      "en": "35 cm high"
+    },
+    "image": "assets/artworks/pajaro-sobre-animal.jpg",
+    "alt": {
+      "es": "Fotografía de la escultura de bronce Pájaro sobre animal",
+      "eu": "Txoria animaliaren gainean brontzezko eskulturaren argazkia",
+      "en": "Photograph of the bronze sculpture Bird on an Animal"
+    },
+    "description": {
+      "es": "Escultura de bronce de silueta alargada, con un pájaro sobre una forma animal estilizada. Sus líneas finas y proporciones inesperadas crean un equilibrio lúdico y casi onírico.",
+      "eu": "Silueta luzeko brontzezko eskultura da, animalia forma estilizatu baten gainean dagoen txori batekin. Lerro finek eta proportzio harrigarriek oreka jostalari eta ia ametsezkoa sortzen dute.",
+      "en": "A bronze sculpture with an elongated silhouette, a bird poised above a stylised animal form. Fine lines and unexpected proportions give it a playful, almost dreamlike balance."
+    },
+    "order": 3
+  }
+]
