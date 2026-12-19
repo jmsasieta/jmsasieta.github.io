@@ -36,6 +36,8 @@ The gallery and artwork detail view are generated from `data/artworks.json`. The
 
 The public `jmsasieta/jmsasieta.github.io` repository uses Settings → Pages → Deploy from a branch → `main` → `/ (root)`. The build generates `sitemap.xml` and `robots.txt` for search discovery; a sitemap helps discovery but does not guarantee indexing or popularity. If the site later uses a custom domain, update the canonical and social preview URLs in `index.html` and `origin` in `scripts/build.mjs`.
 
+Google Search Console verifies the URL-prefix property with the `google-site-verification` meta tag in `index.html`; keep that tag in future builds. The private Umami dashboard uses the website ID in `data/site.json`. The tracker loads on the public site, while local previews skip it.
+
 The artwork detail view offers a piece-specific email inquiry. Before describing a work as available or adding a price, confirm that information with the artist. Better photographs, years and full dimensions, availability, and a longer artist statement would strengthen the public portfolio when supplied.
 
 ## Private originals
