@@ -3,6 +3,11 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+      if (location.protocol === "file:" && !location.pathname.endsWith("/dist/index.html")) {
+        location.replace(new URL(`dist/index.html${location.search}${location.hash}`, location.href));
+      }
+    </script>
     <meta name="theme-color" content="#f8f8f5" />
     <meta name="google-site-verification" content="shE0rvKqTEqGRHXvdzaDod0sHekIfbF9MUmkQsUTCw4" />
     <meta name="description" content="José María Sasieta, artista de Donostia. Archivo de pintura, dibujo y escultura con imágenes y detalles de sus obras." />
