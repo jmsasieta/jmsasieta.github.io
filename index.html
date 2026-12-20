@@ -15,8 +15,8 @@
     <meta property="og:image:alt" content="Paisaje, óleo sobre lienzo de José María Sasieta" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="styles.css?v=20261220" />
-    <script src="app.js" defer></script>
+    <link rel="stylesheet" href="styles.css?v=20261220-2" />
+    <script src="app.js?v=20261220-2" defer></script>
     <script src="analytics.js" defer></script>
     <title>José María Sasieta — Pintura, dibujo y escultura</title>
   </head>
@@ -57,6 +57,13 @@
             <h2 id="works-title" data-i18n="worksTitle">Obra seleccionada</h2>
           </div>
           <p class="section-heading__aside" data-i18n="worksAside">Una selección de pintura y escultura.</p>
+        </div>
+
+        <div class="work-filters" role="group" aria-label="Filtrar obras" data-aria-i18n="workFilters">
+          <button type="button" data-filter="all" aria-pressed="true" data-umami-event="Artwork filter" data-umami-event-category="all"><span data-i18n="filterAll">Todas</span></button>
+          <button type="button" data-filter="painting" aria-pressed="false" data-umami-event="Artwork filter" data-umami-event-category="painting"><span data-i18n="filterPainting">Pintura</span></button>
+          <button type="button" data-filter="drawing" aria-pressed="false" data-umami-event="Artwork filter" data-umami-event-category="drawing"><span data-i18n="filterDrawing">Dibujo</span></button>
+          <button type="button" data-filter="sculpture" aria-pressed="false" data-umami-event="Artwork filter" data-umami-event-category="sculpture"><span data-i18n="filterSculpture">Escultura</span></button>
         </div>
 
         <div class="gallery">
@@ -102,6 +109,7 @@
             </a>
           </article>
         </div>
+        <p class="gallery-empty" data-i18n="drawingSoon" hidden>El archivo de dibujo se está preparando.</p>
       </section>
 
       <section class="artist" id="artista" aria-labelledby="artist-title">
@@ -137,6 +145,25 @@
         </div>
       </section>
     </main>
+
+    <dialog class="artwork-dialog" aria-labelledby="artwork-dialog-title">
+      <div class="artwork-dialog__toolbar">
+        <button class="artwork-dialog__close" type="button"><span data-i18n="close">Cerrar</span><span aria-hidden="true">×</span></button>
+      </div>
+      <div class="artwork-dialog__layout">
+        <div class="artwork-dialog__stage"><img alt="" decoding="async" /></div>
+        <div class="artwork-dialog__content">
+          <p class="overline artwork-dialog__category" data-dialog-category>Obra / José María Sasieta</p>
+          <h2 id="artwork-dialog-title"></h2>
+          <p class="artwork-dialog__facts"><span data-dialog-medium></span><span aria-hidden="true">·</span><span data-dialog-dimensions></span></p>
+          <p class="artwork-dialog__description" data-dialog-description></p>
+          <div class="artwork-dialog__actions">
+            <a class="artwork-dialog__inquiry" href="mailto:laukala@laukala.es" data-umami-event="Artwork inquiry"><span data-i18n="inquire">Escribir sobre esta obra</span><span aria-hidden="true">↗</span></a>
+            <a class="artwork-dialog__page" href="es/obra/paisaje.html"><span data-i18n="viewPage">Ver la página de la obra</span><span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </dialog>
 
     <footer class="site-footer shell">
       <span>José María Sasieta</span>
