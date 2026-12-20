@@ -3,193 +3,146 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f2efe8" />
+    <meta name="theme-color" content="#f6f3ed" />
     <meta name="google-site-verification" content="shE0rvKqTEqGRHXvdzaDod0sHekIfbF9MUmkQsUTCw4" />
-    <meta
-      name="description"
-      content="José María Sasieta, artista en Donostia. Pintura, dibujo y escultura."
-    />
+    <meta name="description" content="José María Sasieta, artista de Donostia. Archivo de pintura, dibujo y escultura con imágenes y detalles de sus obras." />
     <link rel="canonical" href="https://jmsasieta.github.io/" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="José María Sasieta — Artista" />
-    <meta
-      property="og:description"
-      content="Pintura, dibujo y escultura desde Donostia."
-    />
+    <meta property="og:title" content="José María Sasieta — Artista en Donostia" />
+    <meta property="og:description" content="Pintura, dibujo y escultura de José María Sasieta." />
+    <meta property="og:url" content="https://jmsasieta.github.io/" />
     <meta property="og:image" content="https://jmsasieta.github.io/assets/artworks/paisaje.jpg" />
     <meta property="og:image:alt" content="Paisaje, óleo sobre lienzo de José María Sasieta" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
     <script src="app.js" defer></script>
-    <title>José María Sasieta — Artista</title>
+    <script src="analytics.js" defer></script>
+    <title>José María Sasieta — Pintura, dibujo y escultura</title>
   </head>
   <body>
     <a class="skip-link" href="#contenido" data-i18n="skip">Saltar al contenido</a>
 
-    <header class="site-header">
-      <a class="brand" href="#inicio" aria-label="José María Sasieta — inicio" data-aria-i18n="brandHome">
-        <img class="brand__signature" src="assets/signature-cutout.png" alt="" aria-hidden="true" />
+    <header class="site-header shell">
+      <a class="signature-link" href="#inicio" aria-label="José María Sasieta — inicio" data-aria-i18n="home">
+        <img src="assets/signature-cutout.png" alt="" aria-hidden="true" />
       </a>
-
-      <nav class="main-nav" aria-label="Navegación principal" data-aria-i18n="navLabel">
+      <nav class="site-nav" aria-label="Navegación principal" data-aria-i18n="navigation">
         <a href="#obra" data-i18n="navWork" data-umami-event="Navigation" data-umami-event-section="work">Obra</a>
-        <a href="#artista" data-i18n="navAbout" data-umami-event="Navigation" data-umami-event-section="artist">El artista</a>
+        <a href="#artista" data-i18n="navArtist" data-umami-event="Navigation" data-umami-event-section="artist">El artista</a>
         <a href="#contacto" data-i18n="navContact" data-umami-event="Navigation" data-umami-event-section="contact">Contacto</a>
       </nav>
-
-      <div class="language-switch" role="group" aria-label="Idioma" data-aria-i18n="languageLabel">
-        <button type="button" data-language="es" data-umami-event="Language" data-umami-event-language="es" aria-pressed="true">ES</button>
-        <button type="button" data-language="eu" data-umami-event="Language" data-umami-event-language="eu" aria-pressed="false">EU</button>
-        <button type="button" data-language="en" data-umami-event="Language" data-umami-event-language="en" aria-pressed="false">EN</button>
+      <div class="language-switch" role="group" aria-label="Idioma" data-aria-i18n="language">
+        <button type="button" data-language="es" aria-pressed="true">ES</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" data-language="eu" aria-pressed="false">EU</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" data-language="en" aria-pressed="false">EN</button>
       </div>
     </header>
 
     <main id="contenido">
-      <section class="hero page-gutter" id="inicio" aria-labelledby="hero-title">
-        <div class="hero__content">
-          <div class="eyebrow hero__eyebrow">
-            <span class="eyebrow__dot" aria-hidden="true"></span>
-            <span data-i18n="heroEyebrow">Artista · Donostia</span>
-          </div>
-
-          <h1 id="hero-title"><span class="hero__given">José María</span> <span class="hero__family">Sasieta</span></h1>
-
-          <div class="hero__bottom">
-            <p class="hero__lead" data-i18n="heroLead">
-              Pintura, dibujo y escultura. Un archivo de obra que empieza en Donostia.
-            </p>
-            <a class="text-link" href="#obra" data-umami-event="Navigation" data-umami-event-section="work">
-              <span data-i18n="heroCta">Explorar la obra</span>
-            </a>
-          </div>
+      <section class="opening shell" id="inicio" aria-labelledby="page-title">
+        <div>
+          <p class="overline" data-i18n="openingOverline">Artista / Donostia</p>
+          <h1 id="page-title">José María Sasieta</h1>
         </div>
-
-        <div class="hero__visual" id="hero-visual">
-          <div class="hero__visual-inner" id="hero-placeholder" aria-hidden="true">
-            <span class="hero__visual-index">JMS</span>
-            <div class="hero__visual-form">
-              <span class="hero__visual-form-a"></span>
-              <span class="hero__visual-form-b"></span>
-              <span class="hero__visual-form-c"></span>
-            </div>
-            <span class="hero__visual-vertical">PINTURA · DIBUJO · ESCULTURA</span>
-          </div>
-          <img id="hero-image" class="hero__image" alt="" hidden />
-          <div class="hero__visual-caption">
-            <span data-i18n="heroVisualCaption">Archivo de obra</span>
-          </div>
-        </div>
+        <p class="opening__practice" data-i18n="practice">Pintura, dibujo y escultura</p>
       </section>
 
-      <div class="marquee" aria-hidden="true">
-        <span data-i18n="categoryPainting">Pintura</span><span class="marquee__asterisk">✳</span>
-        <span data-i18n="categoryDrawing">Dibujo</span><span class="marquee__asterisk">✳</span>
-        <span data-i18n="categorySculpture">Escultura</span>
-      </div>
-
-      <section class="works page-gutter section-space" id="obra" aria-labelledby="works-title">
+      <section class="works shell" id="obra" aria-labelledby="works-title">
         <div class="section-heading">
           <div>
-            <p class="eyebrow" data-i18n="worksEyebrow">Obra / Archivo</p>
-            <h2 id="works-title"><span data-i18n="worksTitle">Obra</span><span class="accent-dot">.</span></h2>
+            <p class="overline" data-i18n="worksOverline">Archivo de obra</p>
+            <h2 id="works-title" data-i18n="worksTitle">Obra seleccionada</h2>
           </div>
-          <p class="section-heading__aside" data-i18n="worksIntro">
-            Explora cada pieza y consulta sus detalles directamente con el artista.
-          </p>
+          <p class="section-heading__aside" data-i18n="worksAside">Una selección de pintura y escultura.</p>
         </div>
 
-        <div id="works-empty" class="works-empty">
-          <div class="category-index" aria-label="Disciplinas" data-aria-i18n="categoriesLabel">
-            <article class="category-tile category-tile--painting">
-              <div class="category-tile__motif category-tile__motif--painting" aria-hidden="true"></div>
-              <div class="category-tile__meta"><span data-i18n="categoryPainting">Pintura</span></div>
-            </article>
-            <article class="category-tile category-tile--drawing">
-              <div class="category-tile__motif category-tile__motif--drawing" aria-hidden="true"></div>
-              <div class="category-tile__meta"><span data-i18n="categoryDrawing">Dibujo</span></div>
-            </article>
-            <article class="category-tile category-tile--sculpture">
-              <div class="category-tile__motif category-tile__motif--sculpture" aria-hidden="true"></div>
-              <div class="category-tile__meta"><span data-i18n="categorySculpture">Escultura</span></div>
-            </article>
-          </div>
-          <p class="empty-note" data-i18n="emptyNote">
-            El archivo está en preparación. Las fotografías de las obras aparecerán aquí.
-          </p>
-        </div>
+        <div class="gallery">
+          <article class="work work--featured" data-category="painting">
+            <a class="work__open" data-work="paisaje" href="es/obra/paisaje.html" aria-label="Ver Paisaje" data-umami-event="Artwork opened" data-umami-event-artwork="paisaje">
+              <span class="work__surface work__surface--painting">
+                <img src="assets/artworks/paisaje.jpg" alt="Paisaje, óleo con cielo azul y colinas verdes" data-work-alt="paisaje" loading="eager" decoding="async" />
+              </span>
+              <span class="work__caption">
+                <span class="work__number">01 / 03</span>
+                <span class="work__name" data-work-title="paisaje">Paisaje</span>
+                <span class="work__facts"><span data-work-medium="paisaje">Óleo sobre lienzo</span><span class="work__separator" aria-hidden="true">·</span><span data-work-dimensions="paisaje">30 × 40 cm</span></span>
+                <span class="work__arrow" aria-hidden="true">↗</span>
+              </span>
+            </a>
+          </article>
 
-        <div id="works-loaded" hidden>
-          <div class="gallery-toolbar">
-            <div id="gallery-filters" class="gallery-filters" role="group" aria-label="Filtrar obras" data-aria-i18n="filterLabel"></div>
-            <span class="gallery-count" id="gallery-count" aria-live="polite"></span>
-          </div>
-          <div id="gallery" class="gallery"></div>
-        </div>
-      </section>
+          <article class="work work--secondary" data-category="sculpture">
+            <a class="work__open" data-work="calas" href="es/obra/calas.html" aria-label="Ver Calas" data-umami-event="Artwork opened" data-umami-event-artwork="calas">
+              <span class="work__surface work__surface--calas">
+                <img src="assets/artworks/calas.jpg" alt="Fotografía de la escultura Calas, de hierro y cerámica" data-work-alt="calas" loading="lazy" decoding="async" />
+              </span>
+              <span class="work__caption">
+                <span class="work__number">02 / 03</span>
+                <span class="work__name" data-work-title="calas">Calas</span>
+                <span class="work__facts"><span data-work-medium="calas">Hierro y cerámica</span><span class="work__separator" aria-hidden="true">·</span><span data-work-dimensions="calas">60 cm de alto</span></span>
+                <span class="work__arrow" aria-hidden="true">↗</span>
+              </span>
+            </a>
+          </article>
 
-      <section class="artist section-space" id="artista" aria-labelledby="artist-title">
-        <div class="artist__inner page-gutter">
-          <div class="artist__mark">
-            <img class="artist__sketch" src="assets/artist-bird-sketch.jpg" alt="Boceto abstracto de un pájaro posado sobre una varilla" data-alt-i18n="artistSketchAlt" loading="lazy" decoding="async" />
-            <img class="artist__signature" src="assets/signature-cutout.png" alt="" aria-hidden="true" />
-          </div>
-          <div class="artist__content">
-            <p class="eyebrow" data-i18n="aboutEyebrow">El artista</p>
-            <h2 id="artist-title"><span data-i18n="aboutTitle">José María Sasieta</span><span class="accent-dot">.</span></h2>
-            <p id="artist-bio" class="artist__bio">
-              José María Sasieta (Zumarraga, 1955) es un artista que trabaja desde Donostia. Su obra abarca pintura, dibujo y escultura; en sus esculturas combina formas figurativas con hierro, cerámica y bronce.
-            </p>
-            <div class="artist__exhibitions">
-              <p class="eyebrow" data-i18n="exhibitionsTitle">Exposiciones seleccionadas</p>
-              <ul>
-                <li><span>Aranburu, Tolosa</span><time datetime="2004">2004</time></li>
-                <li><span>Elgoibar</span><time datetime="1997">1997</time></li>
-              </ul>
-            </div>
-            <div class="artist__location">
-              <span data-i18n="location">Donostia / San Sebastián, Euskadi</span>
-            </div>
-          </div>
+          <article class="work work--secondary" data-category="sculpture">
+            <a class="work__open" data-work="pajaro-sobre-animal" href="es/obra/pajaro-sobre-animal.html" aria-label="Ver Pájaro sobre animal" data-umami-event="Artwork opened" data-umami-event-artwork="pajaro-sobre-animal">
+              <span class="work__surface work__surface--bronze">
+                <img src="assets/artworks/pajaro-sobre-animal.jpg" alt="Fotografía de la escultura de bronce Pájaro sobre animal" data-work-alt="pajaro-sobre-animal" loading="lazy" decoding="async" />
+              </span>
+              <span class="work__caption">
+                <span class="work__number">03 / 03</span>
+                <span class="work__name" data-work-title="pajaro-sobre-animal">Pájaro sobre animal</span>
+                <span class="work__facts"><span data-work-medium="pajaro-sobre-animal">Bronce</span><span class="work__separator" aria-hidden="true">·</span><span data-work-dimensions="pajaro-sobre-animal">35 cm de alto</span></span>
+                <span class="work__arrow" aria-hidden="true">↗</span>
+              </span>
+            </a>
+          </article>
         </div>
       </section>
 
-      <section class="contact page-gutter section-space" id="contacto" aria-labelledby="contact-title">
-        <p class="eyebrow" data-i18n="contactEyebrow">Contacto</p>
-        <div class="contact__grid">
-          <h2 id="contact-title"><span data-i18n="contactTitle">Hablemos de arte</span><span class="accent-dot">.</span></h2>
-          <div class="contact__details">
-            <p data-i18n="contactIntro">Para consultas sobre disponibilidad, exposiciones o colaboraciones:</p>
-            <a id="contact-email" class="contact__email" href="mailto:jmsasieta@gmail.com" data-umami-event="Contact click">jmsasieta@gmail.com</a>
-            <p class="contact__location" data-i18n="location">Donostia / San Sebastián, Euskadi</p>
+      <section class="artist" id="artista" aria-labelledby="artist-title">
+        <div class="artist__inner shell">
+          <div class="artist__image">
+            <img src="assets/artist-bird-sketch.jpg" alt="Boceto abstracto de un pájaro posado sobre una varilla" data-i18n-alt="birdAlt" loading="lazy" decoding="async" />
+            <p data-i18n="sketchCaption">Apunte de pájaro</p>
           </div>
+          <div class="artist__copy">
+            <p class="overline" data-i18n="artistOverline">Trayectoria</p>
+            <h2 id="artist-title" data-i18n="artistTitle">El artista</h2>
+            <p class="artist__bio" data-i18n="bio">José María Sasieta (Zumarraga, 1955) trabaja desde Donostia. Su práctica reúne pintura, dibujo y escultura. En sus esculturas, las formas figurativas conviven con el hierro, la cerámica y el bronce.</p>
+            <div class="exhibitions">
+              <h3 data-i18n="exhibitions">Exposiciones seleccionadas</h3>
+              <dl>
+                <div><dt>Aranburu, Tolosa</dt><dd>2004</dd></div>
+                <div><dt>Elgoibar</dt><dd>1997</dd></div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact shell" id="contacto" aria-labelledby="contact-title">
+        <div>
+          <p class="overline" data-i18n="contactOverline">Correspondencia</p>
+          <h2 id="contact-title" data-i18n="contactTitle">Contacto</h2>
+        </div>
+        <div class="contact__details">
+          <p data-i18n="contactIntro">Para consultas sobre obras, exposiciones o colaboraciones:</p>
+          <a href="mailto:laukala@laukala.es" class="contact__email" data-umami-event="Contact click">laukala@laukala.es</a>
+          <p class="contact__location" data-i18n="location">Donostia / San Sebastián, Euskadi</p>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer page-gutter">
-      <a class="site-footer__name" href="#inicio">José María Sasieta</a>
-      <span data-i18n="footerRole">Pintura · Dibujo · Escultura</span>
-      <span>© <span id="year"></span></span>
+    <footer class="site-footer shell">
+      <span>José María Sasieta</span>
+      <span data-i18n="footerPractice">Pintura · Dibujo · Escultura</span>
+      <span>© 2026</span>
     </footer>
 
-    <dialog id="artwork-dialog" class="artwork-dialog" aria-labelledby="dialog-title">
-      <div class="artwork-dialog__shell">
-        <button id="dialog-close" class="artwork-dialog__close" type="button" aria-label="Cerrar" data-aria-i18n="close">×</button>
-        <div class="artwork-dialog__image-wrap"><img id="dialog-image" alt="" /></div>
-        <div class="artwork-dialog__info">
-          <p id="dialog-category" class="eyebrow"></p>
-          <h2 id="dialog-title"></h2>
-          <p id="dialog-meta"></p>
-          <p id="dialog-description"></p>
-          <a id="dialog-inquire" class="artwork-dialog__inquire" href="mailto:jmsasieta@gmail.com" data-i18n="inquireWork" data-umami-event="Artwork inquiry">Preguntar por esta obra</a>
-          <div class="artwork-dialog__controls">
-            <button type="button" id="dialog-prev" aria-label="Anterior" data-aria-i18n="previous" data-i18n="previous">Anterior</button>
-            <span id="dialog-position"></span>
-            <button type="button" id="dialog-next" aria-label="Siguiente" data-aria-i18n="next" data-i18n="next">Siguiente</button>
-          </div>
-        </div>
-      </div>
-    </dialog>
   </body>
 </html>

@@ -1,9 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://jmsasieta.github.io/</loc>
     <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/paisaje.jpg</image:loc></image:image>
     <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/calas.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/pajaro-sobre-animal.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/es/obra/paisaje.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/paisaje.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/paisaia.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/landscape.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/paisaje.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/eu/obra/paisaia.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/paisaje.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/paisaia.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/landscape.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/paisaje.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/en/work/landscape.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/paisaje.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/paisaia.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/landscape.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/paisaje.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/es/obra/calas.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/calas.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/kala-loreak.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/calla-lilies.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/calas.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/eu/obra/kala-loreak.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/calas.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/kala-loreak.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/calla-lilies.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/calas.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/en/work/calla-lilies.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/calas.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/kala-loreak.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/calla-lilies.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/calas.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/es/obra/pajaro-sobre-animal.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/pajaro-sobre-animal.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/txoria-animaliaren-gainean.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/bird-on-an-animal.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/pajaro-sobre-animal.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/eu/obra/txoria-animaliaren-gainean.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/pajaro-sobre-animal.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/txoria-animaliaren-gainean.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/bird-on-an-animal.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/pajaro-sobre-animal.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/en/work/bird-on-an-animal.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/pajaro-sobre-animal.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/txoria-animaliaren-gainean.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/bird-on-an-animal.html" />
     <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/pajaro-sobre-animal.jpg</image:loc></image:image>
   </url>
 </urlset>
