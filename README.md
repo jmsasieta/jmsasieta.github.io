@@ -34,6 +34,8 @@ Materials named in the biography also come from the three artwork emails. The si
 
 The gallery template is in `index.html`, with its translated interface text in `app.js`. The build fills the gallery and artwork details from `data/artworks.json`. The contact address is in both `index.html` and `data/site.json`; update both together. The biography copy is in `app.js` and `index.html`. Font files and licenses are in `assets/fonts/`.
 
+If opening the project folder directly, `index.html` redirects to the generated `dist/index.html` so the gallery appears. Run the build first after adding artwork. The public website is `https://jmsasieta.github.io/`.
+
 ## GitHub Pages
 
 The public `jmsasieta/jmsasieta.github.io` repository uses Settings → Pages → Deploy from a branch → `main` → `/ (root)`. The build generates `sitemap.xml` with the homepage and all artwork URLs, plus `robots.txt`. The artwork pages include canonical and `hreflang` links. A sitemap helps discovery but does not guarantee indexing or popularity. If the site later uses a custom domain, update the canonical and social preview URLs in `index.html`, `origin` in both build scripts, and Search Console.
