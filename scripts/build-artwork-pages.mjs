@@ -114,7 +114,7 @@ function detailPage(work, index, language) {
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f6f3ed" />
+    <meta name="theme-color" content="#faf9f5" />
     <meta name="description" content="${escapeHtml(description)}" />
     <link rel="canonical" href="${canonical}" />
 ${alternatives}
@@ -157,7 +157,10 @@ ${languageLinks}
           <p class="overline">${escapeHtml(label.category[work.category])} / José María Sasieta</p>
           <h1>${escapeHtml(title)}</h1>
         </div>
-        <p>${escapeHtml(medium)} <span aria-hidden="true">·</span> ${escapeHtml(dimensions)}</p>
+        <div class="detail__heading-aside">
+          <p>${escapeHtml(medium)} <span aria-hidden="true">·</span> ${escapeHtml(dimensions)}</p>
+          <a class="detail__inquiry" href="mailto:${escapeHtml(site.contactEmail)}?subject=${subject}" data-umami-event="Artwork inquiry" data-umami-event-artwork="${escapeHtml(work.id)}">${escapeHtml(label.enquire)} <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
 
       <figure class="detail__figure">
@@ -170,11 +173,6 @@ ${languageLinks}
           <p class="overline" id="about-title">${escapeHtml(label.about)}</p>
           <p class="detail__description">${escapeHtml(description)}</p>
         </section>
-        <aside>
-          <p class="overline">${escapeHtml(label.enquiries)}</p>
-          <a class="detail__email" href="mailto:${escapeHtml(site.contactEmail)}?subject=${subject}" data-umami-event="Artwork inquiry" data-umami-event-artwork="${escapeHtml(work.id)}">${escapeHtml(label.enquire)} <span aria-hidden="true">↗</span></a>
-          <p>${escapeHtml(label.location)}</p>
-        </aside>
       </div>
 
       <nav class="detail__adjacent" aria-label="${escapeHtml(label.related)}">

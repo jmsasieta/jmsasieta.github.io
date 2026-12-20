@@ -36,7 +36,6 @@
 }
 
 .detail__back:hover,
-.detail__email:hover,
 .detail__adjacent a:hover strong {
   text-decoration: underline;
   text-underline-offset: .3em;
@@ -57,15 +56,45 @@
   line-height: 1.05;
 }
 
-.detail__heading > p {
-  margin: 0 0 .28rem;
-  color: var(--secondary);
-  font-size: .9rem;
-  white-space: nowrap;
+.detail__heading-aside {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1.35rem;
 }
 
-.detail__heading > p span {
+.detail__heading-aside p {
+  margin: 0;
+  color: var(--secondary);
+  font-size: .9rem;
+  line-height: 1.5;
+  text-align: right;
+}
+
+.detail__heading-aside p span {
   padding-inline: .4rem;
+}
+
+.detail__inquiry {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  min-width: 15.5rem;
+  min-height: 3.25rem;
+  border: 1px solid var(--ink);
+  padding: .8rem 1rem;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: .88rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color .15s, color .15s;
+}
+
+.detail__inquiry:hover {
+  background: transparent;
+  color: var(--ink);
 }
 
 .detail__figure {
@@ -98,12 +127,13 @@
 }
 
 .detail__lower {
-  align-items: start;
-  margin-top: clamp(5rem, 9vw, 9rem);
+  margin-top: clamp(4rem, 7vw, 7rem);
+  border-top: 1px solid var(--line);
+  padding-top: 1.2rem;
 }
 
 .detail__lower section {
-  width: min(58%, 42rem);
+  width: min(100%, 48rem);
 }
 
 .detail__description {
@@ -114,28 +144,6 @@
   font-size: clamp(1.35rem, 1.9vw, 1.75rem);
   letter-spacing: -.012em;
   line-height: 1.48;
-}
-
-.detail__lower aside {
-  width: min(30%, 21rem);
-  border-top: 1px solid var(--line);
-  padding-top: 1.1rem;
-}
-
-.detail__email {
-  display: inline-flex;
-  align-items: baseline;
-  gap: 1rem;
-  margin-top: 1.15rem;
-  font-size: .93rem;
-  font-weight: 500;
-  text-decoration: none;
-}
-
-.detail__lower aside > p:last-child {
-  margin-top: 2.5rem;
-  color: var(--secondary);
-  font-size: .79rem;
 }
 
 .detail__adjacent {
@@ -190,9 +198,18 @@
     font-size: clamp(2.2rem, 9vw, 3rem);
   }
 
-  .detail__heading > p {
-    margin-top: 1.5rem;
-    white-space: normal;
+  .detail__heading-aside {
+    align-items: stretch;
+    width: 100%;
+    margin-top: 1.6rem;
+  }
+
+  .detail__heading-aside p {
+    text-align: left;
+  }
+
+  .detail__inquiry {
+    width: 100%;
   }
 
   .detail__stage {
@@ -205,17 +222,8 @@
     max-height: 100%;
   }
 
-  .detail__lower {
-    margin-top: 4.5rem;
-  }
-
-  .detail__lower section,
-  .detail__lower aside {
+  .detail__lower section {
     width: 100%;
-  }
-
-  .detail__lower aside {
-    margin-top: 3.5rem;
   }
 
   .detail__adjacent {
