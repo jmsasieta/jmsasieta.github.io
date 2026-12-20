@@ -5,6 +5,15 @@
     <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/paisaje.jpg</image:loc></image:image>
     <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/calas.jpg</image:loc></image:image>
     <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/pajaro-sobre-animal.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/figuras-junto-al-estanque.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/agujero-negro.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/paisaje-con-figura.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/fuegos-lejanos.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/figura-en-paisaje-2010.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/paseo-por-ulia.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/figura-paisaje-extenso.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/pajaros-negros.jpg</image:loc></image:image>
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/pajaros-y-eclipse.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://jmsasieta.github.io/es/obra/paisaje.html</loc>
@@ -68,5 +77,194 @@
     <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/txoria-animaliaren-gainean.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/bird-on-an-animal.html" />
     <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/pajaro-sobre-animal.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/es/obra/figuras-junto-al-estanque.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/figuras-junto-al-estanque.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/irudiak-urmaelaren-ondoan.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/figures-by-the-pond.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/figuras-junto-al-estanque.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/eu/obra/irudiak-urmaelaren-ondoan.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/figuras-junto-al-estanque.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/irudiak-urmaelaren-ondoan.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/figures-by-the-pond.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/figuras-junto-al-estanque.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/en/work/figures-by-the-pond.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/figuras-junto-al-estanque.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/irudiak-urmaelaren-ondoan.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/figures-by-the-pond.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/figuras-junto-al-estanque.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/es/obra/agujero-negro.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/agujero-negro.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/zulo-beltza.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/black-hole.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/agujero-negro.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/eu/obra/zulo-beltza.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/agujero-negro.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/zulo-beltza.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/black-hole.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/agujero-negro.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/en/work/black-hole.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/agujero-negro.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/zulo-beltza.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/black-hole.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/agujero-negro.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/es/obra/paisaje-de-montana-con-figura-solitaria.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/paisaje-de-montana-con-figura-solitaria.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/mendiko-paisaia-irudi-bakartiarekin.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/mountain-landscape-with-lonely-figure.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/paisaje-con-figura.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/eu/obra/mendiko-paisaia-irudi-bakartiarekin.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/paisaje-de-montana-con-figura-solitaria.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/mendiko-paisaia-irudi-bakartiarekin.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/mountain-landscape-with-lonely-figure.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/paisaje-con-figura.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/en/work/mountain-landscape-with-lonely-figure.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/paisaje-de-montana-con-figura-solitaria.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/mendiko-paisaia-irudi-bakartiarekin.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/mountain-landscape-with-lonely-figure.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/paisaje-con-figura.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/es/obra/fuegos-de-tiempos-lejanos.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/fuegos-de-tiempos-lejanos.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/aspaldiko-suak.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/past-distance-fires.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/fuegos-lejanos.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/eu/obra/aspaldiko-suak.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/fuegos-de-tiempos-lejanos.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/aspaldiko-suak.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/past-distance-fires.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/fuegos-lejanos.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/en/work/past-distance-fires.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/fuegos-de-tiempos-lejanos.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/aspaldiko-suak.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/past-distance-fires.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/fuegos-lejanos.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/es/obra/figura-en-un-paisaje-homenaje-a-friedrich.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/figura-en-un-paisaje-homenaje-a-friedrich.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/irudia-paisaia-batean-friedrichi-omenaldia.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/figure-in-a-landscape-homage-to-friedrich.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/figura-en-paisaje-2010.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/eu/obra/irudia-paisaia-batean-friedrichi-omenaldia.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/figura-en-un-paisaje-homenaje-a-friedrich.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/irudia-paisaia-batean-friedrichi-omenaldia.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/figure-in-a-landscape-homage-to-friedrich.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/figura-en-paisaje-2010.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/en/work/figure-in-a-landscape-homage-to-friedrich.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/figura-en-un-paisaje-homenaje-a-friedrich.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/irudia-paisaia-batean-friedrichi-omenaldia.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/figure-in-a-landscape-homage-to-friedrich.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/figura-en-paisaje-2010.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/es/obra/paseo-solitario-por-ulia.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/paseo-solitario-por-ulia.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/uliako-ibilaldi-bakartia.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/solitary-walk-on-ulia.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/paseo-por-ulia.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/eu/obra/uliako-ibilaldi-bakartia.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/paseo-solitario-por-ulia.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/uliako-ibilaldi-bakartia.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/solitary-walk-on-ulia.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/paseo-por-ulia.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/en/work/solitary-walk-on-ulia.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/paseo-solitario-por-ulia.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/uliako-ibilaldi-bakartia.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/solitary-walk-on-ulia.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/paseo-por-ulia.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/es/obra/figura-en-un-paisaje-extenso.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/figura-en-un-paisaje-extenso.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/irudia-paisaia-zabal-batean.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/figure-in-an-expansive-landscape.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/figura-paisaje-extenso.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/eu/obra/irudia-paisaia-zabal-batean.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/figura-en-un-paisaje-extenso.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/irudia-paisaia-zabal-batean.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/figure-in-an-expansive-landscape.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/figura-paisaje-extenso.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/en/work/figure-in-an-expansive-landscape.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/figura-en-un-paisaje-extenso.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/irudia-paisaia-zabal-batean.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/figure-in-an-expansive-landscape.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/figura-paisaje-extenso.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/es/obra/pajaros-negros.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/pajaros-negros.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/txori-beltzak.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/black-birds.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/pajaros-negros.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/eu/obra/txori-beltzak.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/pajaros-negros.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/txori-beltzak.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/black-birds.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/pajaros-negros.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/en/work/black-birds.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/pajaros-negros.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/txori-beltzak.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/black-birds.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/pajaros-negros.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/es/obra/pajaros-y-eclipse.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/pajaros-y-eclipse.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/txoriak-eta-eklipsea.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/birds-and-eclipse.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/pajaros-y-eclipse.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/eu/obra/txoriak-eta-eklipsea.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/pajaros-y-eclipse.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/txoriak-eta-eklipsea.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/birds-and-eclipse.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/pajaros-y-eclipse.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/en/work/birds-and-eclipse.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/pajaros-y-eclipse.html" />
+    <xhtml:link rel="alternate" hreflang="eu" href="https://jmsasieta.github.io/eu/obra/txoriak-eta-eklipsea.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://jmsasieta.github.io/en/work/birds-and-eclipse.html" />
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/pajaros-y-eclipse.jpg</image:loc></image:image>
   </url>
 </urlset>
