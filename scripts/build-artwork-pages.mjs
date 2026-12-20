@@ -22,6 +22,51 @@ export const artworkPaths = {
     es: "es/obra/pajaro-sobre-animal.html",
     eu: "eu/obra/txoria-animaliaren-gainean.html",
     en: "en/work/bird-on-an-animal.html"
+  },
+  "figuras-junto-al-estanque": {
+    es: "es/obra/figuras-junto-al-estanque.html",
+    eu: "eu/obra/irudiak-urmaelaren-ondoan.html",
+    en: "en/work/figures-by-the-pond.html"
+  },
+  "agujero-negro": {
+    es: "es/obra/agujero-negro.html",
+    eu: "eu/obra/zulo-beltza.html",
+    en: "en/work/black-hole.html"
+  },
+  "paisaje-con-figura": {
+    es: "es/obra/paisaje-de-montana-con-figura-solitaria.html",
+    eu: "eu/obra/mendiko-paisaia-irudi-bakartiarekin.html",
+    en: "en/work/mountain-landscape-with-lonely-figure.html"
+  },
+  "fuegos-lejanos": {
+    es: "es/obra/fuegos-de-tiempos-lejanos.html",
+    eu: "eu/obra/aspaldiko-suak.html",
+    en: "en/work/past-distance-fires.html"
+  },
+  "figura-en-paisaje-2010": {
+    es: "es/obra/figura-en-un-paisaje-homenaje-a-friedrich.html",
+    eu: "eu/obra/irudia-paisaia-batean-friedrichi-omenaldia.html",
+    en: "en/work/figure-in-a-landscape-homage-to-friedrich.html"
+  },
+  "paseo-por-ulia": {
+    es: "es/obra/paseo-solitario-por-ulia.html",
+    eu: "eu/obra/uliako-ibilaldi-bakartia.html",
+    en: "en/work/solitary-walk-on-ulia.html"
+  },
+  "figura-paisaje-extenso": {
+    es: "es/obra/figura-en-un-paisaje-extenso.html",
+    eu: "eu/obra/irudia-paisaia-zabal-batean.html",
+    en: "en/work/figure-in-an-expansive-landscape.html"
+  },
+  "pajaros-negros": {
+    es: "es/obra/pajaros-negros.html",
+    eu: "eu/obra/txori-beltzak.html",
+    en: "en/work/black-birds.html"
+  },
+  "pajaros-y-eclipse": {
+    es: "es/obra/pajaros-y-eclipse.html",
+    eu: "eu/obra/txoriak-eta-eklipsea.html",
+    en: "en/work/birds-and-eclipse.html"
   }
 };
 
@@ -39,6 +84,8 @@ const labels = {
     previous: "Obra anterior",
     next: "Obra siguiente",
     contactSubject: "Consulta sobre",
+    source: "Publicada por el artista en Instagram",
+    sourceBlog: "Publicada por el artista en su blog",
     skip: "Saltar al contenido",
     location: "Donostia / San Sebastián, Euskadi"
   },
@@ -55,6 +102,8 @@ const labels = {
     previous: "Aurreko lana",
     next: "Hurrengo lana",
     contactSubject: "Lanari buruzko kontsulta:",
+    source: "Artistak Instagramen argitaratua",
+    sourceBlog: "Artistak bere blogean argitaratua",
     skip: "Edukira nagusira joan",
     location: "Donostia / San Sebastián, Euskal Herria"
   },
@@ -71,6 +120,8 @@ const labels = {
     previous: "Previous work",
     next: "Next work",
     contactSubject: "Enquiry about",
+    source: "Posted by the artist on Instagram",
+    sourceBlog: "Posted by the artist on his blog",
     skip: "Skip to content",
     location: "Donostia / San Sebastián, Basque Country"
   }
@@ -94,6 +145,10 @@ function detailPage(work, index, language) {
   const canonical = `${origin}/${artworkPaths[work.id][language]}`;
   const absoluteImage = `${origin}/${work.image}`;
   const subject = encodeURIComponent(`${label.contactSubject} ${title}`);
+  const facts = [medium, work.year, dimensions].filter(Boolean).map(escapeHtml).join(' <span aria-hidden="true">·</span> ');
+  const source = work.sourceUrl
+    ? `<a class="detail__source" href="${escapeHtml(work.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(work.sourceType === "blog" ? label.sourceBlog : label.source)} <span aria-hidden="true">↗</span></a>`
+    : "";
   const alternatives = Object.keys(labels).map((other) =>
     `    <link rel="alternate" hreflang="${other}" href="${origin}/${artworkPaths[work.id][other]}" />`
   ).join("\n");
@@ -114,7 +169,7 @@ function detailPage(work, index, language) {
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#faf9f5" />
+    <meta name="theme-color" content="#f8f8f5" />
     <meta name="description" content="${escapeHtml(description)}" />
     <link rel="canonical" href="${canonical}" />
 ${alternatives}
@@ -126,8 +181,8 @@ ${alternatives}
     <meta property="og:image:alt" content="${escapeHtml(alt)}" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="../../styles.css?v=20261220" />
-    <link rel="stylesheet" href="../../detail.css?v=20261220" />
+    <link rel="stylesheet" href="../../styles.css?v=20261220-5" />
+    <link rel="stylesheet" href="../../detail.css?v=20261220-5" />
     <script src="../../analytics.js" defer></script>
     <title>${escapeHtml(title)} — José María Sasieta</title>
   </head>
@@ -158,20 +213,21 @@ ${languageLinks}
           <h1>${escapeHtml(title)}</h1>
         </div>
         <div class="detail__heading-aside">
-          <p>${escapeHtml(medium)} <span aria-hidden="true">·</span> ${escapeHtml(dimensions)}</p>
+          <p>${facts}</p>
           <a class="detail__inquiry" href="mailto:${escapeHtml(site.contactEmail)}?subject=${subject}" data-umami-event="Artwork inquiry" data-umami-event-artwork="${escapeHtml(work.id)}">${escapeHtml(label.enquire)} <span aria-hidden="true">↗</span></a>
         </div>
       </div>
 
       <figure class="detail__figure">
-        <div class="detail__stage"><img src="${escapeHtml(image)}" alt="${escapeHtml(alt)}" decoding="async" /></div>
-        <figcaption>${escapeHtml(title)} <span aria-hidden="true">·</span> ${escapeHtml(medium)}</figcaption>
+        <div class="detail__stage"><img class="${work.id === "agujero-negro" ? "artwork-image--black-hole" : ""}" src="${escapeHtml(image)}" alt="${escapeHtml(alt)}" decoding="async" /></div>
+        <figcaption>${escapeHtml(title)}${work.year ? ` <span aria-hidden="true">·</span> ${escapeHtml(work.year)}` : ""}</figcaption>
       </figure>
 
       <div class="detail__lower">
         <section aria-labelledby="about-title">
           <p class="overline" id="about-title">${escapeHtml(label.about)}</p>
-          <p class="detail__description">${escapeHtml(description)}</p>
+          <p class="detail__description">${escapeHtml(description)}</p>${source ? `
+          ${source}` : ""}
         </section>
       </div>
 

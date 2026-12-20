@@ -87,5 +87,218 @@
       "en": "A bronze sculpture with an elongated silhouette, a bird poised above a stylised animal form. Fine lines and unexpected proportions give it a playful, almost dreamlike balance."
     },
     "order": 3
+  },
+  {
+    "id": "figuras-junto-al-estanque",
+    "title": {
+      "es": "Figuras junto al estanque",
+      "eu": "Irudiak urmaelaren ondoan",
+      "en": "Figures by the Pond"
+    },
+    "category": "drawing",
+    "medium": { "es": "Dibujo", "eu": "Marrazkia", "en": "Drawing" },
+    "dimensions": "",
+    "year": "2026",
+    "image": "assets/artworks/figuras-junto-al-estanque.jpg",
+    "alt": {
+      "es": "Dibujo de numerosas figuras entre líneas rápidas alrededor de un estanque",
+      "eu": "Urmael baten inguruan marra bizkorren artean ageri diren irudi ugariko marrazkia",
+      "en": "Drawing of many figures among quick lines around a pond"
+    },
+    "description": {
+      "es": "Numerosas figuras aparecen entre líneas rápidas y superpuestas. El trazo construye un paisaje lleno de movimiento alrededor del estanque.",
+      "eu": "Irudi ugari ageri dira marra bizkor eta gainjarrien artean. Trazuak mugimenduz betetako paisaia osatzen du urmaelaren inguruan.",
+      "en": "Many figures emerge among quick, overlapping lines. The marks build a landscape full of movement around the pond."
+    },
+    "sourceUrl": "https://www.instagram.com/sasieta.drawings/p/DgAuCz1IaZI/",
+    "order": 4
+  },
+  {
+    "id": "agujero-negro",
+    "title": { "es": "Agujero negro", "eu": "Zulo beltza", "en": "Black Hole" },
+    "category": "drawing",
+    "medium": { "es": "Dibujo", "eu": "Marrazkia", "en": "Drawing" },
+    "dimensions": "40 cm",
+    "year": "2022",
+    "image": "assets/artworks/agujero-negro.jpg",
+    "alt": {
+      "es": "Dibujo de un gran círculo oscuro atravesado por líneas geométricas claras",
+      "eu": "Lerro geometriko argiek zeharkatzen duten zirkulu ilun handi baten marrazkia",
+      "en": "Drawing of a large dark circle crossed by pale geometric lines"
+    },
+    "description": {
+      "es": "Un círculo oscuro ocupa casi toda la hoja. Líneas claras, angulares y pequeños puntos rompen su superficie y sugieren una profundidad incierta.",
+      "eu": "Zirkulu ilun batek ia orri osoa hartzen du. Lerro argi eta angeluarrek eta puntu txikiek gainazala hausten dute, sakonera zehaztugabea iradokiz.",
+      "en": "A dark circle fills almost the entire sheet. Pale angular lines and small points interrupt its surface, suggesting an uncertain depth."
+    },
+    "sourceUrl": "https://www.instagram.com/sasieta.drawings/p/De_XcwDILdr/",
+    "order": 5
+  },
+  {
+    "id": "paisaje-con-figura",
+    "title": {
+      "es": "Paisaje de montaña con figura solitaria",
+      "eu": "Mendiko paisaia irudi bakartiarekin",
+      "en": "Mountain Landscape with Lonely Figure"
+    },
+    "category": "drawing",
+    "medium": { "es": "Dibujo", "eu": "Marrazkia", "en": "Drawing" },
+    "dimensions": "40 cm",
+    "year": "2026",
+    "image": "assets/artworks/paisaje-con-figura.jpg",
+    "alt": {
+      "es": "Dibujo en blanco y negro de montañas, árboles y una pequeña figura solitaria",
+      "eu": "Mendiak, zuhaitzak eta irudi bakarti txiki bat dituen zuri-beltzeko marrazkia",
+      "en": "Black-and-white drawing of mountains, trees, and a small solitary figure"
+    },
+    "description": {
+      "es": "El relieve se forma con manchas oscuras y zonas de papel sin marcar. Una figura pequeña da escala a la extensión abierta del paisaje.",
+      "eu": "Erliebea orban ilunek eta markarik gabeko paper-eremuek osatzen dute. Irudi txiki batek eskala ematen dio paisaia irekiaren zabaltasunari.",
+      "en": "Dark marks and areas of untouched paper shape the terrain. A small figure gives scale to the open expanse of the landscape."
+    },
+    "sourceUrl": "https://www.instagram.com/sasieta.drawings/p/DgNz8aNo1SQ/",
+    "order": 6
+  },
+  {
+    "id": "fuegos-lejanos",
+    "title": {
+      "es": "Fuegos de tiempos lejanos",
+      "eu": "Aspaldiko suak",
+      "en": "Past Distance Fires"
+    },
+    "category": "drawing",
+    "medium": { "es": "Grafito sobre papel", "eu": "Grafitoa paper gainean", "en": "Graphite on paper" },
+    "dimensions": "30 × 40 cm",
+    "year": "2026",
+    "image": "assets/artworks/fuegos-lejanos.jpg",
+    "alt": {
+      "es": "Dibujo a grafito de formas rocosas, una figura pequeña y una nube oscura",
+      "eu": "Harri-formak, irudi txiki bat eta hodei ilun bat dituen grafitozko marrazkia",
+      "en": "Graphite drawing of rocky forms, a small figure, and a dark cloud"
+    },
+    "description": {
+      "es": "El grafito perfila formas rocosas de contorno tenue. Una figura aislada y una nube oscura dan tensión a la escena abierta.",
+      "eu": "Grafitoak harri-formak marrazten ditu, ertz leunekin. Irudi bakarti batek eta hodei ilun batek tentsioa ematen diote eszena irekiari.",
+      "en": "Graphite traces rocky forms with soft edges. An isolated figure and a dark cloud add tension to the open scene."
+    },
+    "sourceUrl": "https://www.instagram.com/sasieta.drawings/p/DgIdTqGoMNI/",
+    "order": 7
+  },
+  {
+    "id": "figura-en-paisaje-2010",
+    "title": {
+      "es": "Figura en un paisaje (homenaje a Friedrich)",
+      "eu": "Irudia paisaia batean (Friedrichi omenaldia)",
+      "en": "Figure in a Landscape (Homage to Friedrich)"
+    },
+    "category": "drawing",
+    "medium": { "es": "Dibujo", "eu": "Marrazkia", "en": "Drawing" },
+    "dimensions": "",
+    "image": "assets/artworks/figura-en-paisaje-2010.jpg",
+    "alt": {
+      "es": "Dibujo de un paisaje abierto con árboles, trazos negros y una figura diminuta",
+      "eu": "Zuhaitzak, trazu beltzak eta irudi txiki bat dituen paisaia irekiaren marrazkia",
+      "en": "Drawing of an open landscape with trees, black marks, and a tiny figure"
+    },
+    "description": {
+      "es": "Un horizonte bajo deja mucho espacio sin marcar. Los árboles y una figura diminuta aparecen con trazos negros concentrados en el centro del paisaje.",
+      "eu": "Beheko horizonteak markarik gabeko espazio zabala uzten du. Zuhaitzak eta irudi txiki bat trazu beltzez ageri dira paisaiaren erdian.",
+      "en": "A low horizon leaves broad areas untouched. Trees and a tiny figure appear in concentrated black marks near the centre of the landscape."
+    },
+    "sourceUrl": "https://sasieta.blogspot.com/2010/12/figura-en-un-paisaje-honoring-to.html",
+    "sourceType": "blog",
+    "order": 8
+  },
+  {
+    "id": "paseo-por-ulia",
+    "title": {
+      "es": "Paseo solitario por Ulia",
+      "eu": "Uliako ibilaldi bakartia",
+      "en": "Solitary Walk on Ulia"
+    },
+    "category": "drawing",
+    "medium": { "es": "Dibujo", "eu": "Marrazkia", "en": "Drawing" },
+    "dimensions": "",
+    "image": "assets/artworks/paseo-por-ulia.jpg",
+    "alt": {
+      "es": "Dibujo de un pájaro oscuro ante unos árboles de trazo ligero",
+      "eu": "Trazu arineko zuhaitzen aurrean dagoen txori ilun baten marrazkia",
+      "en": "Drawing of a dark bird before lightly sketched trees"
+    },
+    "description": {
+      "es": "Un pájaro oscuro ocupa el primer plano frente a unos árboles apenas sugeridos. La gran extensión de papel blanco da aire al recorrido.",
+      "eu": "Txori ilun bat lehen planoan ageri da, doi-doi iradokitako zuhaitzen aurrean. Paper zuriaren zabaltasunak arnasa ematen dio ibilbideari.",
+      "en": "A dark bird stands in the foreground before trees drawn with a light touch. The wide area of white paper gives the scene room to breathe."
+    },
+    "sourceUrl": "https://sasieta.blogspot.com/2012/06/paseo-solitario-por-ulia.html",
+    "sourceType": "blog",
+    "order": 9
+  },
+  {
+    "id": "figura-paisaje-extenso",
+    "title": {
+      "es": "Figura en un paisaje extenso (homenaje a Friedrich)",
+      "eu": "Irudia paisaia zabal batean (Friedrichi omenaldia)",
+      "en": "Figure in an Expansive Landscape (Homage to Friedrich)"
+    },
+    "category": "drawing",
+    "medium": { "es": "Dibujo", "eu": "Marrazkia", "en": "Drawing" },
+    "dimensions": "",
+    "image": "assets/artworks/figura-paisaje-extenso.jpg",
+    "alt": {
+      "es": "Dibujo de un cielo rayado y una luna clara sobre un horizonte bajo",
+      "eu": "Zeru marratua eta ilargi argia beheko horizonte baten gainean dituen marrazkia",
+      "en": "Drawing of a hatched sky and bright moon above a low horizon"
+    },
+    "description": {
+      "es": "Una bóveda de líneas diagonales rodea un disco claro sobre el horizonte. El contraste entre el cielo denso y la franja vacía inferior crea una escena de escala amplia.",
+      "eu": "Lerro diagonalez osatutako ganga batek disko argi bat inguratzen du horizontearen gainean. Zeru trinkoaren eta beheko zerrenda hutsaren arteko kontrasteak eskala handiko eszena sortzen du.",
+      "en": "A vault of diagonal lines surrounds a bright disc above the horizon. The contrast between the dense sky and the open strip below gives the scene a wide scale."
+    },
+    "sourceUrl": "https://sasieta.blogspot.com/2012/05/figura-en-un-paisaje-extenso-homenaje.html",
+    "sourceType": "blog",
+    "order": 10
+  },
+  {
+    "id": "pajaros-negros",
+    "title": { "es": "Pájaros negros", "eu": "Txori beltzak", "en": "Black Birds" },
+    "category": "drawing",
+    "medium": { "es": "Dibujo", "eu": "Marrazkia", "en": "Drawing" },
+    "dimensions": "",
+    "image": "assets/artworks/pajaros-negros.jpg",
+    "alt": {
+      "es": "Dibujo de una gran silueta negra y un pájaro pequeño en vuelo",
+      "eu": "Silueta beltz handi bat eta hegaldian dagoen txori txiki bat dituen marrazkia",
+      "en": "Drawing of a broad black form and a small bird in flight"
+    },
+    "description": {
+      "es": "Una gran forma negra ocupa casi toda la composición mientras un pájaro pequeño cruza el espacio blanco. La diferencia de escala da fuerza a la imagen.",
+      "eu": "Forma beltz handi batek ia konposizio osoa hartzen du; txori txiki batek, berriz, espazio zuria zeharkatzen du. Eskala-aldeak indarra ematen dio irudiari.",
+      "en": "A large black form occupies almost the entire composition while a small bird crosses the white space. The change in scale gives the image its force."
+    },
+    "sourceUrl": "https://sasieta.blogspot.com/2013/10/black-birds.html",
+    "sourceType": "blog",
+    "order": 11
+  },
+  {
+    "id": "pajaros-y-eclipse",
+    "title": { "es": "Pájaros y eclipse", "eu": "Txoriak eta eklipsea", "en": "Birds and Eclipse" },
+    "category": "drawing",
+    "medium": { "es": "Dibujo", "eu": "Marrazkia", "en": "Drawing" },
+    "dimensions": "",
+    "image": "assets/artworks/pajaros-y-eclipse.jpg",
+    "alt": {
+      "es": "Dibujo de un gran pájaro negro, líneas pálidas y un pequeño eclipse",
+      "eu": "Txori beltz handi bat, lerro zurbilak eta eklipse txiki bat dituen marrazkia",
+      "en": "Drawing of a large black bird, pale lines, and a small eclipse"
+    },
+    "description": {
+      "es": "Una silueta negra de pájaro convive con trazos casi invisibles y una pequeña forma de eclipse. El espacio vacío acentúa la tensión entre las figuras.",
+      "eu": "Txoriaren silueta beltza ia ikusezinak diren trazuekin eta eklipse-forma txiki batekin batera ageri da. Espazio hutsak figuren arteko tentsioa nabarmentzen du.",
+      "en": "A black bird silhouette sits beside barely visible lines and a small eclipse form. The empty space heightens the tension between the shapes."
+    },
+    "sourceUrl": "https://sasieta.blogspot.com/2013/10/pajaros-y-eclipse.html",
+    "sourceType": "blog",
+    "order": 12
   }
 ]

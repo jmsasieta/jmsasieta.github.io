@@ -7,8 +7,9 @@ A static portfolio for José María Sasieta, with Spanish, Basque, and English c
 - *Paisaje* — oil on canvas, 30 × 40 cm
 - *Calas* — iron and ceramic, 60 cm high
 - *Pájaro sobre animal* — bronze, 35 cm high
+- Nine drawings selected from the artist's [drawings Instagram](https://www.instagram.com/sasieta.drawings/) and [art blog](https://sasieta.blogspot.com/). They trace a recurring line through open landscapes, isolated figures, birds, and dark geometric forms. Each drawing record links to its original post.
 
-The artwork records come from the artist's emails. Artwork years have not been supplied, so they are not shown. Titles are translated for the Spanish, Basque, and English views.
+The first three artwork records come from the artist's emails. Their years have not been supplied, so they are not shown. For the later drawings, years, dimensions, and materials appear only when stated in the original Instagram caption. Blog publication dates are not treated as artwork creation dates. Titles and descriptions are translated for Spanish, Basque, and English.
 
 ## Biography sources
 
@@ -25,13 +26,13 @@ Materials named in the biography also come from the three artwork emails. The si
 1. Save the original photo in `originals/`. This folder is ignored by Git because camera files can contain private metadata.
 2. Make a public copy: `node scripts/strip-jpeg-metadata.mjs originals/PHOTO.jpeg assets/artworks/slug.jpg`. The script removes camera and location metadata while preserving color profiles and display orientation.
 3. Add a record to `data/artworks.json` with the title and verified details. Supply `title`, `medium`, `alt`, and `description` in `es`, `eu`, and `en`. Leave unknown details out; do not infer them from the photo.
-4. Add its localized URLs in `scripts/build-artwork-pages.mjs` and `app.js`, and add its gallery card in `index.html`.
+4. Add its localized URLs in `scripts/build-artwork-pages.mjs`. The build creates its gallery card and language data from the artwork record.
 5. Run `node --check app.js`, `node scripts/check-content.mjs`, and `node scripts/build.mjs`.
 6. Preview with `python3 -m http.server 4173 --directory dist`, including the artwork pages and mobile layout.
 7. Commit the source changes to `source` in the `jmsasieta/jmsasieta.github.io` repository.
 8. Copy the contents of `dist/` into a checkout of that repository's `main` branch, preserving `.nojekyll`, then commit and push `main`. GitHub Pages publishes the branch automatically.
 
-The gallery markup is in `index.html` and its translated text is in `app.js`. Artwork details are generated from `data/artworks.json`. The contact address is in both `index.html` and `data/site.json`; update both together. The biography copy is in `app.js` and `index.html`. The Newsreader font and its license are in `assets/fonts/`.
+The gallery template is in `index.html`, with its translated interface text in `app.js`. The build fills the gallery and artwork details from `data/artworks.json`. The contact address is in both `index.html` and `data/site.json`; update both together. The biography copy is in `app.js` and `index.html`. Font files and licenses are in `assets/fonts/`.
 
 ## GitHub Pages
 
