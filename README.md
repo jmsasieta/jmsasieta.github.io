@@ -1,6 +1,6 @@
 # José María Sasieta — portfolio
 
-A static portfolio for José María Sasieta, with Spanish, Basque, and English copy. The live address is `https://jmsasieta.github.io/`. The public repository's `main` branch contains the built site; its `source` branch contains the editable project. The owner or their assistant updates artwork in `source`, builds the site, then publishes the resulting `dist/` files to `main`.
+A static portfolio for José María Sasieta, with Spanish, Basque, and English copy. The live address is `https://jmsasieta.github.io/`. The public repository's `main` branch contains the built site; its `source` branch contains the editable project. The homepage uses an editorial catalogue layout, and each work has a separate, shareable page in each language. The owner or their assistant updates artwork in `source`, builds the site, then publishes the resulting `dist/` files to `main`.
 
 ## Current works
 
@@ -24,19 +24,20 @@ Materials named in the biography also come from the three artwork emails. The si
 
 1. Save the original photo in `originals/`. This folder is ignored by Git because camera files can contain private metadata.
 2. Make a public copy: `node scripts/strip-jpeg-metadata.mjs originals/PHOTO.jpeg assets/artworks/slug.jpg`. The script removes camera and location metadata while preserving color profiles and display orientation.
-3. Add a record to `data/artworks.json` with the title and verified details. Supply `title`, `medium`, and `alt` in `es`, `eu`, and `en`. Leave unknown details out; do not infer them from the photo.
-4. Run `node --check app.js`, `node scripts/check-content.mjs`, and `node scripts/build.mjs`.
-5. Preview with `python3 -m http.server 4173 --directory dist`.
-6. Commit the source changes to `source` in the `jmsasieta/jmsasieta.github.io` repository.
-7. Copy the contents of `dist/` into a checkout of that repository's `main` branch, preserving `.nojekyll`, then commit and push `main`. GitHub Pages publishes the branch automatically.
+3. Add a record to `data/artworks.json` with the title and verified details. Supply `title`, `medium`, `alt`, and `description` in `es`, `eu`, and `en`. Leave unknown details out; do not infer them from the photo.
+4. Add its localized URLs in `scripts/build-artwork-pages.mjs` and `app.js`, and add its gallery card in `index.html`.
+5. Run `node --check app.js`, `node scripts/check-content.mjs`, and `node scripts/build.mjs`.
+6. Preview with `python3 -m http.server 4173 --directory dist`, including the artwork pages and mobile layout.
+7. Commit the source changes to `source` in the `jmsasieta/jmsasieta.github.io` repository.
+8. Copy the contents of `dist/` into a checkout of that repository's `main` branch, preserving `.nojekyll`, then commit and push `main`. GitHub Pages publishes the branch automatically.
 
-The gallery and artwork detail view are generated from `data/artworks.json`. The hero image, contact address, and brief biography are in `data/site.json`.
+The gallery markup is in `index.html` and its translated text is in `app.js`. Artwork details are generated from `data/artworks.json`. The contact address is in both `index.html` and `data/site.json`; update both together. The biography copy is in `app.js` and `index.html`. The Newsreader font and its license are in `assets/fonts/`.
 
 ## GitHub Pages
 
-The public `jmsasieta/jmsasieta.github.io` repository uses Settings → Pages → Deploy from a branch → `main` → `/ (root)`. The build generates `sitemap.xml` and `robots.txt` for search discovery; a sitemap helps discovery but does not guarantee indexing or popularity. If the site later uses a custom domain, update the canonical and social preview URLs in `index.html` and `origin` in `scripts/build.mjs`.
+The public `jmsasieta/jmsasieta.github.io` repository uses Settings → Pages → Deploy from a branch → `main` → `/ (root)`. The build generates `sitemap.xml` with the homepage and all artwork URLs, plus `robots.txt`. The artwork pages include canonical and `hreflang` links. A sitemap helps discovery but does not guarantee indexing or popularity. If the site later uses a custom domain, update the canonical and social preview URLs in `index.html`, `origin` in both build scripts, and Search Console.
 
-Google Search Console verifies the URL-prefix property with the `google-site-verification` meta tag in `index.html`; keep that tag in future builds. The private Umami dashboard uses the website ID in `data/site.json`. The tracker loads on the public site, while local previews skip it.
+Google Search Console verifies the URL-prefix property with the `google-site-verification` meta tag in `index.html`; keep that tag in future builds. Submit `https://jmsasieta.github.io/sitemap.xml` in Search Console after publication. The private Umami dashboard uses the website ID in `data/site.json`. The tracker loads on the public site, while local previews skip it.
 
 The artwork detail view offers a piece-specific email inquiry. Before describing a work as available or adding a price, confirm that information with the artist. Better photographs, years and full dimensions, availability, and a longer artist statement would strengthen the public portfolio when supplied.
 
