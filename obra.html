@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+      if (location.protocol === "file:" && !location.pathname.endsWith("/dist/obra.html")) {
+        location.replace(new URL(`dist/obra.html${location.search}${location.hash}`, location.href));
+      }
+    </script>
+    <meta name="theme-color" content="#f8f8f5" />
+    <meta name="google-site-verification" content="shE0rvKqTEqGRHXvdzaDod0sHekIfbF9MUmkQsUTCw4" />
+    <meta name="description" content="Archivo de pintura, dibujo y escultura de José María Sasieta, artista de Donostia. Obras e información en español, euskera e inglés." />
+    <link rel="canonical" href="https://jmsasieta.github.io/obra.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Archivo de obra — José María Sasieta" />
+    <meta property="og:description" content="Pintura, dibujo y escultura de José María Sasieta." />
+    <meta property="og:url" content="https://jmsasieta.github.io/obra.html" />
+    <meta property="og:image" content="https://jmsasieta.github.io/assets/artworks/paisaje.jpg" />
+    <meta property="og:image:alt" content="Paisaje, óleo sobre lienzo de José María Sasieta" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css?v=20261221-1" />
+    <script src="artworks-data.js?v=20261221-1" defer></script>
+    <script src="app.js?v=20261221-1" defer></script>
+    <script src="analytics.js" defer></script>
+    <title>Archivo de obra — José María Sasieta</title>
+  </head>
+  <body data-page="work">
+    <a class="skip-link" href="#contenido" data-i18n="skip">Saltar al contenido</a>
+
+    <header class="site-header shell">
+      <a class="signature-link" href="index.html" data-page-link="home" aria-label="José María Sasieta — inicio" data-aria-i18n="home">
+        <img src="assets/signature-cutout.png" alt="" aria-hidden="true" />
+      </a>
+      <nav class="site-nav" aria-label="Navegación principal" data-aria-i18n="navigation">
+        <a href="index.html" data-page-link="home" data-i18n="navHome">Inicio</a>
+        <a href="obra.html" data-page-link="work" data-i18n="navWork" aria-current="page" data-umami-event="Navigation" data-umami-event-section="work">Obra</a>
+        <a href="artista.html" data-page-link="artist" data-i18n="navArtist" data-umami-event="Navigation" data-umami-event-section="artist">El artista</a>
+        <a href="contacto.html" data-page-link="contact" data-i18n="navContact" data-umami-event="Navigation" data-umami-event-section="contact">Contacto</a>
+      </nav>
+      <div class="language-switch" role="group" aria-label="Idioma" data-aria-i18n="language">
+        <button type="button" data-language="es" aria-pressed="true">ES</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" data-language="eu" aria-pressed="false">EU</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" data-language="en" aria-pressed="false">EN</button>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="works works--page shell" id="obra" aria-labelledby="works-title">
+        <div class="section-heading">
+          <div>
+            <p class="overline" data-i18n="worksOverline">01 / Obra</p>
+            <h1 id="works-title" data-i18n="worksTitle">Archivo de obra</h1>
+          </div>
+          <p class="section-heading__aside" data-i18n="worksAside">Una selección de pintura, dibujo y escultura. En los dibujos reaparecen paisajes abiertos, figuras solitarias y pájaros.</p>
+        </div>
+
+        <div class="work-filters" role="group" aria-label="Filtrar obras" data-aria-i18n="workFilters">
+          <button type="button" data-filter="all" aria-pressed="true" data-umami-event="Artwork filter" data-umami-event-category="all"><span data-i18n="filterAll">Todas</span></button>
+          <button type="button" data-filter="painting" aria-pressed="false" data-umami-event="Artwork filter" data-umami-event-category="painting"><span data-i18n="filterPainting">Pintura</span></button>
+          <button type="button" data-filter="drawing" aria-pressed="false" data-umami-event="Artwork filter" data-umami-event-category="drawing"><span data-i18n="filterDrawing">Dibujo</span></button>
+          <button type="button" data-filter="sculpture" aria-pressed="false" data-umami-event="Artwork filter" data-umami-event-category="sculpture"><span data-i18n="filterSculpture">Escultura</span></button>
+        </div>
+
+        <div class="gallery">
+          <!-- ARTWORK_CARDS -->
+        </div>
+      </section>
+
+    </main>
+
+    <dialog class="artwork-dialog" aria-labelledby="artwork-dialog-title">
+      <div class="artwork-dialog__toolbar">
+        <span class="artwork-dialog__counter" aria-live="polite">01 / 12</span>
+        <button class="artwork-dialog__close" type="button"><span data-i18n="close">Cerrar</span><span aria-hidden="true">×</span></button>
+      </div>
+      <div class="artwork-dialog__layout">
+        <div class="artwork-dialog__visual">
+          <div class="artwork-dialog__stage"><img alt="" decoding="async" /></div>
+          <div class="artwork-dialog__browse" role="group" aria-label="Navegar por las obras" data-aria-i18n="viewerNavigation">
+            <button type="button" class="artwork-dialog__previous"><span aria-hidden="true">←</span><span data-i18n="previous">Anterior</span></button>
+            <button type="button" class="artwork-dialog__next"><span data-i18n="next">Siguiente</span><span aria-hidden="true">→</span></button>
+          </div>
+        </div>
+        <div class="artwork-dialog__content">
+          <p class="overline artwork-dialog__category" data-dialog-category>Obra / José María Sasieta</p>
+          <h2 id="artwork-dialog-title" aria-live="polite"></h2>
+          <p class="artwork-dialog__facts"><span data-dialog-medium></span><span aria-hidden="true">·</span><span data-dialog-dimensions></span></p>
+          <p class="artwork-dialog__description" data-dialog-description></p>
+          <div class="artwork-dialog__actions">
+            <a class="artwork-dialog__inquiry" href="mailto:laukala@laukala.es" data-umami-event="Artwork inquiry"><span data-i18n="inquire">Escribir sobre esta obra</span><span aria-hidden="true">↗</span></a>
+            <a class="artwork-dialog__page" href="es/obra/paisaje.html"><span data-i18n="viewPage">Ver la página de la obra</span><span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <footer class="site-footer shell">
+      <span>José María Sasieta</span>
+      <span data-i18n="footerPractice">Pintura · Dibujo · Escultura</span>
+      <span>© 2026</span>
+    </footer>
+
+  </body>
+</html>

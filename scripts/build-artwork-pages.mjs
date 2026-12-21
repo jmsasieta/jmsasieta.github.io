@@ -73,6 +73,7 @@ export const artworkPaths = {
 const labels = {
   es: {
     back: "Volver al archivo",
+    navHome: "Inicio",
     navWork: "Obra",
     navArtist: "El artista",
     navContact: "Contacto",
@@ -91,6 +92,7 @@ const labels = {
   },
   eu: {
     back: "Artxibora itzuli",
+    navHome: "Hasiera",
     navWork: "Lanak",
     navArtist: "Artista",
     navContact: "Kontaktua",
@@ -109,6 +111,7 @@ const labels = {
   },
   en: {
     back: "Back to the archive",
+    navHome: "Home",
     navWork: "Work",
     navArtist: "The artist",
     navContact: "Contact",
@@ -142,6 +145,9 @@ function detailPage(work, index, language) {
   const alt = localized(work.alt, language);
   const image = `../../${work.image}`;
   const home = `../../index.html?lang=${language}`;
+  const archive = `../../obra.html?lang=${language}`;
+  const artist = `../../artista.html?lang=${language}`;
+  const contact = `../../contacto.html?lang=${language}`;
   const canonical = `${origin}/${artworkPaths[work.id][language]}`;
   const absoluteImage = `${origin}/${work.image}`;
   const subject = encodeURIComponent(`${label.contactSubject} ${title}`);
@@ -181,21 +187,22 @@ ${alternatives}
     <meta property="og:image:alt" content="${escapeHtml(alt)}" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="../../styles.css?v=20261220-5" />
-    <link rel="stylesheet" href="../../detail.css?v=20261220-5" />
+    <link rel="stylesheet" href="../../styles.css?v=20261221-1" />
+    <link rel="stylesheet" href="../../detail.css?v=20261221-1" />
     <script src="../../analytics.js" defer></script>
     <title>${escapeHtml(title)} — José María Sasieta</title>
   </head>
   <body>
     <a class="skip-link" href="#contenido">${escapeHtml(label.skip)}</a>
     <header class="site-header shell">
-      <a class="signature-link" href="${home}#inicio" aria-label="José María Sasieta">
+      <a class="signature-link" href="${home}" aria-label="José María Sasieta">
         <img src="../../assets/signature-cutout.png" alt="" aria-hidden="true" />
       </a>
       <nav class="site-nav" aria-label="${escapeHtml(label.navWork)}">
-        <a href="${home}#obra">${escapeHtml(label.navWork)}</a>
-        <a href="${home}#artista">${escapeHtml(label.navArtist)}</a>
-        <a href="${home}#contacto">${escapeHtml(label.navContact)}</a>
+        <a href="${home}">${escapeHtml(label.navHome)}</a>
+        <a href="${archive}" aria-current="page">${escapeHtml(label.navWork)}</a>
+        <a href="${artist}">${escapeHtml(label.navArtist)}</a>
+        <a href="${contact}">${escapeHtml(label.navContact)}</a>
       </nav>
       <div class="language-switch" aria-label="Language">
 ${languageLinks}
@@ -204,7 +211,7 @@ ${languageLinks}
 
     <main id="contenido" class="detail shell">
       <div class="detail__top">
-        <a href="${home}#obra" class="detail__back"><span aria-hidden="true">←</span> ${escapeHtml(label.back)}</a>
+        <a href="${archive}" class="detail__back"><span aria-hidden="true">←</span> ${escapeHtml(label.back)}</a>
         <span>${indexLabel(index)}</span>
       </div>
       <div class="detail__heading">

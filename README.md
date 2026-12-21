@@ -1,6 +1,6 @@
 # José María Sasieta — portfolio
 
-A static portfolio for José María Sasieta, with Spanish, Basque, and English copy. The live address is `https://jmsasieta.github.io/`. The public repository's `main` branch contains the built site; its `source` branch contains the editable project. The homepage uses an editorial catalogue layout, and each work has a separate, shareable page in each language. The owner or their assistant updates artwork in `source`, builds the site, then publishes the resulting `dist/` files to `main`.
+A static portfolio for José María Sasieta, with Spanish, Basque, and English copy. The live address is `https://jmsasieta.github.io/`. The public repository's `main` branch contains the built site; its `source` branch contains the editable project. The site has separate Home, Work, Artist, and Contact pages. Home introduces the artist and links to the complete archive with an artwork image. Each work has a separate, shareable page in each language. The owner or their assistant updates artwork in `source`, builds the site, then publishes the resulting `dist/` files to `main`.
 
 ## Current works
 
@@ -32,13 +32,13 @@ Materials named in the biography also come from the three artwork emails. The si
 7. Commit the source changes to `source` in the `jmsasieta/jmsasieta.github.io` repository.
 8. Copy the contents of `dist/` into a checkout of that repository's `main` branch, preserving `.nojekyll`, then commit and push `main`. GitHub Pages publishes the branch automatically.
 
-The gallery template is in `index.html`, with its translated interface text in `app.js`. The build fills the gallery and artwork details from `data/artworks.json`. The contact address is in both `index.html` and `data/site.json`; update both together. The biography copy is in `app.js` and `index.html`. Font files and licenses are in `assets/fonts/`.
+The home, archive, biography, and contact templates are `index.html`, `obra.html`, `artista.html`, and `contacto.html`. The build fills the archive gallery and artwork details from `data/artworks.json`; translated interface text is in `app.js`. The contact address is in `contacto.html`, `obra.html`, and `data/site.json`; update all three together. The biography copy is in `app.js` and `artista.html`. Font files and licenses are in `assets/fonts/`.
 
-If opening the project folder directly, `index.html` redirects to the generated `dist/index.html` so the gallery appears. Run the build first after adding artwork. The public website is `https://jmsasieta.github.io/`.
+If opening the project folder directly, its page files redirect to the generated `dist/` pages. Run the build first after changing artwork or layout. The public website is `https://jmsasieta.github.io/`.
 
 ## GitHub Pages
 
-The public `jmsasieta/jmsasieta.github.io` repository uses Settings → Pages → Deploy from a branch → `main` → `/ (root)`. The build generates `sitemap.xml` with the homepage and all artwork URLs, plus `robots.txt`. The artwork pages include canonical and `hreflang` links. A sitemap helps discovery but does not guarantee indexing or popularity. If the site later uses a custom domain, update the canonical and social preview URLs in `index.html`, `origin` in both build scripts, and Search Console.
+The public `jmsasieta/jmsasieta.github.io` repository uses Settings → Pages → Deploy from a branch → `main` → `/ (root)`. The build generates `sitemap.xml` with all four top-level pages and all artwork URLs, plus `robots.txt`. The artwork pages include canonical and `hreflang` links. A sitemap helps discovery but does not guarantee indexing or popularity. If the site later uses a custom domain, update the canonical and social preview URLs in the four top-level page files, `origin` in both build scripts, and Search Console.
 
 Google Search Console verifies the URL-prefix property with the `google-site-verification` meta tag in `index.html`; keep that tag in future builds. Submit `https://jmsasieta.github.io/sitemap.xml` in Search Console after publication. The private Umami dashboard uses the website ID in `data/site.json`. The tracker loads on the public site, while local previews skip it.
 

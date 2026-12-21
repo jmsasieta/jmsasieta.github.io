@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+      if (location.protocol === "file:" && !location.pathname.endsWith("/dist/artista.html")) {
+        location.replace(new URL(`dist/artista.html${location.search}${location.hash}`, location.href));
+      }
+    </script>
+    <meta name="theme-color" content="#f8f8f5" />
+    <meta name="google-site-verification" content="shE0rvKqTEqGRHXvdzaDod0sHekIfbF9MUmkQsUTCw4" />
+    <meta name="description" content="Biografía y exposiciones de José María Sasieta, artista nacido en Zumarraga que trabaja desde Donostia." />
+    <link rel="canonical" href="https://jmsasieta.github.io/artista.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="El artista — José María Sasieta" />
+    <meta property="og:description" content="Biografía y exposiciones de José María Sasieta." />
+    <meta property="og:url" content="https://jmsasieta.github.io/artista.html" />
+    <meta property="og:image" content="https://jmsasieta.github.io/assets/artworks/paisaje-con-figura.jpg" />
+    <meta property="og:image:alt" content="Paisaje de montaña con figura solitaria, dibujo de José María Sasieta" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css?v=20261221-1" />
+    <script src="artworks-data.js?v=20261221-1" defer></script>
+    <script src="app.js?v=20261221-1" defer></script>
+    <script src="analytics.js" defer></script>
+    <title>El artista — José María Sasieta</title>
+  </head>
+  <body data-page="artist">
+    <a class="skip-link" href="#contenido" data-i18n="skip">Saltar al contenido</a>
+
+    <header class="site-header shell">
+      <a class="signature-link" href="index.html" data-page-link="home" aria-label="José María Sasieta — inicio" data-aria-i18n="home">
+        <img src="assets/signature-cutout.png" alt="" aria-hidden="true" />
+      </a>
+      <nav class="site-nav" aria-label="Navegación principal" data-aria-i18n="navigation">
+        <a href="index.html" data-page-link="home" data-i18n="navHome">Inicio</a>
+        <a href="obra.html" data-page-link="work" data-i18n="navWork" data-umami-event="Navigation" data-umami-event-section="work">Obra</a>
+        <a href="artista.html" data-page-link="artist" data-i18n="navArtist" aria-current="page" data-umami-event="Navigation" data-umami-event-section="artist">El artista</a>
+        <a href="contacto.html" data-page-link="contact" data-i18n="navContact" data-umami-event="Navigation" data-umami-event-section="contact">Contacto</a>
+      </nav>
+      <div class="language-switch" role="group" aria-label="Idioma" data-aria-i18n="language">
+        <button type="button" data-language="es" aria-pressed="true">ES</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" data-language="eu" aria-pressed="false">EU</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" data-language="en" aria-pressed="false">EN</button>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="artist" id="artista" aria-labelledby="artist-title">
+        <div class="artist__inner shell">
+          <div class="artist__image">
+            <a data-artist-work-link href="es/obra/paisaje-de-montana-con-figura-solitaria.html" aria-label="Ver Paisaje de montaña con figura solitaria">
+              <img src="assets/artworks/paisaje-con-figura.jpg" alt="Paisaje de montaña con figura solitaria, dibujo en blanco y negro de José María Sasieta" data-i18n-alt="artistImageAlt" loading="lazy" decoding="async" />
+              <p data-i18n="artistImageCaption">Paisaje de montaña con figura solitaria, 2026</p>
+            </a>
+          </div>
+          <div class="artist__copy">
+            <p class="overline" data-i18n="artistOverline">02 / Trayectoria</p>
+            <h1 id="artist-title" data-i18n="artistTitle">El artista</h1>
+            <p class="artist__bio" data-i18n="bio">José María Sasieta (Zumarraga, 1955) trabaja desde Donostia. Su práctica reúne pintura, dibujo y escultura. En sus esculturas, las formas figurativas conviven con el hierro, la cerámica y el bronce.</p>
+            <div class="exhibitions">
+              <h2 data-i18n="exhibitions">Exposiciones seleccionadas</h2>
+              <dl>
+                <div><dt>Aranburu, Tolosa</dt><dd>2004</dd></div>
+                <div><dt>Elgoibar</dt><dd>1997</dd></div>
+              </dl>
+            </div>
+            <div class="artist__online">
+              <p class="overline" data-i18n="online">También en Instagram</p>
+              <div class="artist__online-links">
+                <a href="https://www.instagram.com/sasieta.drawings/" target="_blank" rel="noopener noreferrer" data-umami-event="External archive" data-umami-event-source="drawings">@sasieta.drawings <span aria-hidden="true">↗</span></a>
+                <a href="https://www.instagram.com/sasieta.streetphoto/" target="_blank" rel="noopener noreferrer" data-umami-event="External archive" data-umami-event-source="streetphoto">@sasieta.streetphoto <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer shell">
+      <span>José María Sasieta</span>
+      <span data-i18n="footerPractice">Pintura · Dibujo · Escultura</span>
+      <span>© 2026</span>
+    </footer>
+
+  </body>
+</html>

@@ -7,7 +7,7 @@ const dist = resolve(root, "dist");
 const origin = "https://jmsasieta.github.io";
 rmSync(dist, { recursive: true, force: true });
 mkdirSync(dist, { recursive: true });
-for (const name of ["styles.css", "detail.css", "app.js", "analytics.js", "data", "assets"]) {
+for (const name of ["index.html", "artista.html", "contacto.html", "styles.css", "detail.css", "app.js", "analytics.js", "data", "assets"]) {
   cpSync(resolve(root, name), resolve(dist, name), { recursive: true });
 }
 const artworks = JSON.parse(readFileSync(resolve(root, "data/artworks.json"), "utf8"));
@@ -49,9 +49,9 @@ const cards = artworks.map((work, index) => {
             </a>
           </article>`;
 }).join("\n\n");
-const template = readFileSync(resolve(root, "index.html"), "utf8");
-if (!template.includes("<!-- ARTWORK_CARDS -->")) throw new Error("Missing artwork card marker in homepage");
-writeFileSync(resolve(dist, "index.html"), template.replace("<!-- ARTWORK_CARDS -->", cards));
+const template = readFileSync(resolve(root, "obra.html"), "utf8");
+if (!template.includes("<!-- ARTWORK_CARDS -->")) throw new Error("Missing artwork card marker in archive page");
+writeFileSync(resolve(dist, "obra.html"), template.replace("<!-- ARTWORK_CARDS -->", cards));
 writeFileSync(resolve(dist, "artworks-data.js"), `window.SASIETA_ARTWORKS = ${JSON.stringify(artworks)};\nwindow.SASIETA_ARTWORK_PATHS = ${JSON.stringify(artworkPaths)};\n`);
 const pages = buildArtworkPages();
 const images = artworks.map((work) => `    <image:image><image:loc>${origin}/${work.image}</image:loc></image:image>`).join("\n");
@@ -69,8 +69,14 @@ writeFileSync(resolve(dist, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>${origin}/</loc>
+    <image:image><image:loc>${origin}/assets/artworks/paisaje-con-figura.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>${origin}/obra.html</loc>
 ${images}
   </url>
+  <url><loc>${origin}/artista.html</loc></url>
+  <url><loc>${origin}/contacto.html</loc></url>
 ${artworkEntries}
 </urlset>
 `);
