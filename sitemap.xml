@@ -2,6 +2,10 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://jmsasieta.github.io/</loc>
+    <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/paisaje-con-figura.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmsasieta.github.io/obra.html</loc>
     <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/paisaje.jpg</image:loc></image:image>
     <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/calas.jpg</image:loc></image:image>
     <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/pajaro-sobre-animal.jpg</image:loc></image:image>
@@ -15,6 +19,8 @@
     <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/pajaros-negros.jpg</image:loc></image:image>
     <image:image><image:loc>https://jmsasieta.github.io/assets/artworks/pajaros-y-eclipse.jpg</image:loc></image:image>
   </url>
+  <url><loc>https://jmsasieta.github.io/artista.html</loc></url>
+  <url><loc>https://jmsasieta.github.io/contacto.html</loc></url>
   <url>
     <loc>https://jmsasieta.github.io/es/obra/paisaje.html</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://jmsasieta.github.io/es/obra/paisaje.html" />

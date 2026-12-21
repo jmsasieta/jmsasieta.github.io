@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+      if (location.protocol === "file:" && !location.pathname.endsWith("/dist/obra.html")) {
+        location.replace(new URL(`dist/obra.html${location.search}${location.hash}`, location.href));
+      }
+    </script>
+    <meta name="theme-color" content="#f8f8f5" />
+    <meta name="google-site-verification" content="shE0rvKqTEqGRHXvdzaDod0sHekIfbF9MUmkQsUTCw4" />
+    <meta name="description" content="Archivo de pintura, dibujo y escultura de José María Sasieta, artista de Donostia. Obras e información en español, euskera e inglés." />
+    <link rel="canonical" href="https://jmsasieta.github.io/obra.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Archivo de obra — José María Sasieta" />
+    <meta property="og:description" content="Pintura, dibujo y escultura de José María Sasieta." />
+    <meta property="og:url" content="https://jmsasieta.github.io/obra.html" />
+    <meta property="og:image" content="https://jmsasieta.github.io/assets/artworks/paisaje.jpg" />
+    <meta property="og:image:alt" content="Paisaje, óleo sobre lienzo de José María Sasieta" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css?v=20261221-1" />
+    <script src="artworks-data.js?v=20261221-1" defer></script>
+    <script src="app.js?v=20261221-1" defer></script>
+    <script src="analytics.js" defer></script>
+    <title>Archivo de obra — José María Sasieta</title>
+  </head>
+  <body data-page="work">
+    <a class="skip-link" href="#contenido" data-i18n="skip">Saltar al contenido</a>
+
+    <header class="site-header shell">
+      <a class="signature-link" href="index.html" data-page-link="home" aria-label="José María Sasieta — inicio" data-aria-i18n="home">
+        <img src="assets/signature-cutout.png" alt="" aria-hidden="true" />
+      </a>
+      <nav class="site-nav" aria-label="Navegación principal" data-aria-i18n="navigation">
+        <a href="index.html" data-page-link="home" data-i18n="navHome">Inicio</a>
+        <a href="obra.html" data-page-link="work" data-i18n="navWork" aria-current="page" data-umami-event="Navigation" data-umami-event-section="work">Obra</a>
+        <a href="artista.html" data-page-link="artist" data-i18n="navArtist" data-umami-event="Navigation" data-umami-event-section="artist">El artista</a>
+        <a href="contacto.html" data-page-link="contact" data-i18n="navContact" data-umami-event="Navigation" data-umami-event-section="contact">Contacto</a>
+      </nav>
+      <div class="language-switch" role="group" aria-label="Idioma" data-aria-i18n="language">
+        <button type="button" data-language="es" aria-pressed="true">ES</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" data-language="eu" aria-pressed="false">EU</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" data-language="en" aria-pressed="false">EN</button>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="works works--page shell" id="obra" aria-labelledby="works-title">
+        <div class="section-heading">
+          <div>
+            <p class="overline" data-i18n="worksOverline">01 / Obra</p>
+            <h1 id="works-title" data-i18n="worksTitle">Archivo de obra</h1>
+          </div>
+          <p class="section-heading__aside" data-i18n="worksAside">Una selección de pintura, dibujo y escultura. En los dibujos reaparecen paisajes abiertos, figuras solitarias y pájaros.</p>
+        </div>
+
+        <div class="work-filters" role="group" aria-label="Filtrar obras" data-aria-i18n="workFilters">
+          <button type="button" data-filter="all" aria-pressed="true" data-umami-event="Artwork filter" data-umami-event-category="all"><span data-i18n="filterAll">Todas</span></button>
+          <button type="button" data-filter="painting" aria-pressed="false" data-umami-event="Artwork filter" data-umami-event-category="painting"><span data-i18n="filterPainting">Pintura</span></button>
+          <button type="button" data-filter="drawing" aria-pressed="false" data-umami-event="Artwork filter" data-umami-event-category="drawing"><span data-i18n="filterDrawing">Dibujo</span></button>
+          <button type="button" data-filter="sculpture" aria-pressed="false" data-umami-event="Artwork filter" data-umami-event-category="sculpture"><span data-i18n="filterSculpture">Escultura</span></button>
+        </div>
+
+        <div class="gallery">
+                    <article class="work work--featured" data-category="painting">
+            <a class="work__open" data-work="paisaje" href="es/obra/paisaje.html" aria-label="Ver Paisaje" data-umami-event="Artwork opened" data-umami-event-artwork="paisaje">
+              <span class="work__surface">
+                <img src="assets/artworks/paisaje.jpg" alt="Paisaje, óleo con cielo azul y colinas verdes" data-work-alt="paisaje" loading="eager" decoding="async" />
+              </span>
+              <span class="work__caption">
+                <span class="work__number">01 / 12</span>
+                <span class="work__name" data-work-title="paisaje">Paisaje</span>
+                <span class="work__facts">Óleo sobre lienzo · 30 × 40 cm</span>
+                <span class="work__action"><span data-i18n="openWork">Ampliar</span><span aria-hidden="true">↗</span></span>
+              </span>
+            </a>
+          </article>
+
+          <article class="work work--calas" data-category="sculpture">
+            <a class="work__open" data-work="calas" href="es/obra/calas.html" aria-label="Ver Calas" data-umami-event="Artwork opened" data-umami-event-artwork="calas">
+              <span class="work__surface">
+                <img src="assets/artworks/calas.jpg" alt="Fotografía de la escultura Calas, de hierro y cerámica" data-work-alt="calas" loading="lazy" decoding="async" />
+              </span>
+              <span class="work__caption">
+                <span class="work__number">02 / 12</span>
+                <span class="work__name" data-work-title="calas">Calas</span>
+                <span class="work__facts">Hierro y cerámica · 60 cm de alto</span>
+                <span class="work__action"><span data-i18n="openWork">Ampliar</span><span aria-hidden="true">↗</span></span>
+              </span>
+            </a>
+          </article>
+
+          <article class="work work--bronze" data-category="sculpture">
+            <a class="work__open" data-work="pajaro-sobre-animal" href="es/obra/pajaro-sobre-animal.html" aria-label="Ver Pájaro sobre animal" data-umami-event="Artwork opened" data-umami-event-artwork="pajaro-sobre-animal">
+              <span class="work__surface">
+                <img src="assets/artworks/pajaro-sobre-animal.jpg" alt="Fotografía de la escultura de bronce Pájaro sobre animal" data-work-alt="pajaro-sobre-animal" loading="lazy" decoding="async" />
+              </span>
+              <span class="work__caption">
+                <span class="work__number">03 / 12</span>
+                <span class="work__name" data-work-title="pajaro-sobre-animal">Pájaro sobre animal</span>
+                <span class="work__facts">Bronce · 35 cm de alto</span>
+                <span class="work__action"><span data-i18n="openWork">Ampliar</span><span aria-hidden="true">↗</span></span>
+              </span>
+            </a>
+          </article>
+
+          <article class="work work--figuras" data-category="drawing">
+            <a class="work__open" data-work="figuras-junto-al-estanque" href="es/obra/figuras-junto-al-estanque.html" aria-label="Ver Figuras junto al estanque" data-umami-event="Artwork opened" data-umami-event-artwork="figuras-junto-al-estanque">
+              <span class="work__surface">
+                <img src="assets/artworks/figuras-junto-al-estanque.jpg" alt="Dibujo de numerosas figuras entre líneas rápidas alrededor de un estanque" data-work-alt="figuras-junto-al-estanque" loading="lazy" decoding="async" />
+              </span>
+              <span class="work__caption">
+                <span class="work__number">04 / 12</span>
+                <span class="work__name" data-work-title="figuras-junto-al-estanque">Figuras junto al estanque</span>
+                <span class="work__facts">Dibujo · 2026</span>
+                <span class="work__action"><span data-i18n="openWork">Ampliar</span><span aria-hidden="true">↗</span></span>
+              </span>
+            </a>
+          </article>
+
+          <article class="work work--black-hole" data-category="drawing">
+            <a class="work__open" data-work="agujero-negro" href="es/obra/agujero-negro.html" aria-label="Ver Agujero negro" data-umami-event="Artwork opened" data-umami-event-artwork="agujero-negro">
+              <span class="work__surface">
+                <img class="artwork-image--black-hole" src="assets/artworks/agujero-negro.jpg" alt="Dibujo de un gran círculo oscuro atravesado por líneas geométricas claras" data-work-alt="agujero-negro" loading="lazy" decoding="async" />
+              </span>
+              <span class="work__caption">
+                <span class="work__number">05 / 12</span>
+                <span class="work__name" data-work-title="agujero-negro">Agujero negro</span>
+                <span class="work__facts">Dibujo · 2022 · 40 cm</span>
+                <span class="work__action"><span data-i18n="openWork">Ampliar</span><span aria-hidden="true">↗</span></span>
+              </span>
+            </a>
+          </article>
+
+          <article class="work work--mountain" data-category="drawing">
+            <a class="work__open" data-work="paisaje-con-figura" href="es/obra/paisaje-de-montana-con-figura-solitaria.html" aria-label="Ver Paisaje de montaña con figura solitaria" data-umami-event="Artwork opened" data-umami-event-artwork="paisaje-con-figura">
+              <span class="work__surface">
+                <img src="assets/artworks/paisaje-con-figura.jpg" alt="Dibujo en blanco y negro de montañas, árboles y una pequeña figura solitaria" data-work-alt="paisaje-con-figura" loading="lazy" decoding="async" />
+              </span>
+              <span class="work__caption">
+                <span class="work__number">06 / 12</span>
+                <span class="work__name" data-work-title="paisaje-con-figura">Paisaje de montaña con figura solitaria</span>
+                <span class="work__facts">Dibujo · 2026 · 40 cm</span>
+                <span class="work__action"><span data-i18n="openWork">Ampliar</span><span aria-hidden="true">↗</span></span>
+              </span>
+            </a>
+          </article>
+
+          <article class="work work--fires" data-category="drawing">
+            <a class="work__open" data-work="fuegos-lejanos" href="es/obra/fuegos-de-tiempos-lejanos.html" aria-label="Ver Fuegos de tiempos lejanos" data-umami-event="Artwork opened" data-umami-event-artwork="fuegos-lejanos">
+              <span class="work__surface">
+                <img src="assets/artworks/fuegos-lejanos.jpg" alt="Dibujo a grafito de formas rocosas, una figura pequeña y una nube oscura" data-work-alt="fuegos-lejanos" loading="lazy" decoding="async" />
+              </span>
+              <span class="work__caption">
+                <span class="work__number">07 / 12</span>
+                <span class="work__name" data-work-title="fuegos-lejanos">Fuegos de tiempos lejanos</span>
+                <span class="work__facts">Grafito sobre papel · 2026 · 30 × 40 cm</span>
+                <span class="work__action"><span data-i18n="openWork">Ampliar</span><span aria-hidden="true">↗</span></span>
+              </span>
+            </a>
+          </article>
+
+          <article class="work work--figure-2010" data-category="drawing">
+            <a class="work__open" data-work="figura-en-paisaje-2010" href="es/obra/figura-en-un-paisaje-homenaje-a-friedrich.html" aria-label="Ver Figura en un paisaje (homenaje a Friedrich)" data-umami-event="Artwork opened" data-umami-event-artwork="figura-en-paisaje-2010">
+              <span class="work__surface">
+                <img src="assets/artworks/figura-en-paisaje-2010.jpg" alt="Dibujo de un paisaje abierto con árboles, trazos negros y una figura diminuta" data-work-alt="figura-en-paisaje-2010" loading="lazy" decoding="async" />
+              </span>
+              <span class="work__caption">
+                <span class="work__number">08 / 12</span>
+                <span class="work__name" data-work-title="figura-en-paisaje-2010">Figura en un paisaje (homenaje a Friedrich)</span>
+                <span class="work__facts">Dibujo</span>
+                <span class="work__action"><span data-i18n="openWork">Ampliar</span><span aria-hidden="true">↗</span></span>
+              </span>
+            </a>
+          </article>
+
+          <article class="work work--ulia" data-category="drawing">
+            <a class="work__open" data-work="paseo-por-ulia" href="es/obra/paseo-solitario-por-ulia.html" aria-label="Ver Paseo solitario por Ulia" data-umami-event="Artwork opened" data-umami-event-artwork="paseo-por-ulia">
+              <span class="work__surface">
+                <img src="assets/artworks/paseo-por-ulia.jpg" alt="Dibujo de un pájaro oscuro ante unos árboles de trazo ligero" data-work-alt="paseo-por-ulia" loading="lazy" decoding="async" />
+              </span>
+              <span class="work__caption">
+                <span class="work__number">09 / 12</span>
+                <span class="work__name" data-work-title="paseo-por-ulia">Paseo solitario por Ulia</span>
+                <span class="work__facts">Dibujo</span>
+                <span class="work__action"><span data-i18n="openWork">Ampliar</span><span aria-hidden="true">↗</span></span>
+              </span>
+            </a>
+          </article>
+
+          <article class="work work--friedrich" data-category="drawing">
+            <a class="work__open" data-work="figura-paisaje-extenso" href="es/obra/figura-en-un-paisaje-extenso.html" aria-label="Ver Figura en un paisaje extenso (homenaje a Friedrich)" data-umami-event="Artwork opened" data-umami-event-artwork="figura-paisaje-extenso">
+              <span class="work__surface">
+                <img src="assets/artworks/figura-paisaje-extenso.jpg" alt="Dibujo de un cielo rayado y una luna clara sobre un horizonte bajo" data-work-alt="figura-paisaje-extenso" loading="lazy" decoding="async" />
+              </span>
+              <span class="work__caption">
+                <span class="work__number">10 / 12</span>
+                <span class="work__name" data-work-title="figura-paisaje-extenso">Figura en un paisaje extenso (homenaje a Friedrich)</span>
+                <span class="work__facts">Dibujo</span>
+                <span class="work__action"><span data-i18n="openWork">Ampliar</span><span aria-hidden="true">↗</span></span>
+              </span>
+            </a>
+          </article>
+
+          <article class="work work--black-birds" data-category="drawing">
+            <a class="work__open" data-work="pajaros-negros" href="es/obra/pajaros-negros.html" aria-label="Ver Pájaros negros" data-umami-event="Artwork opened" data-umami-event-artwork="pajaros-negros">
+              <span class="work__surface">
+                <img src="assets/artworks/pajaros-negros.jpg" alt="Dibujo de una gran silueta negra y un pájaro pequeño en vuelo" data-work-alt="pajaros-negros" loading="lazy" decoding="async" />
+              </span>
+              <span class="work__caption">
+                <span class="work__number">11 / 12</span>
+                <span class="work__name" data-work-title="pajaros-negros">Pájaros negros</span>
+                <span class="work__facts">Dibujo</span>
+                <span class="work__action"><span data-i18n="openWork">Ampliar</span><span aria-hidden="true">↗</span></span>
+              </span>
+            </a>
+          </article>
+
+          <article class="work work--birds-eclipse" data-category="drawing">
+            <a class="work__open" data-work="pajaros-y-eclipse" href="es/obra/pajaros-y-eclipse.html" aria-label="Ver Pájaros y eclipse" data-umami-event="Artwork opened" data-umami-event-artwork="pajaros-y-eclipse">
+              <span class="work__surface">
+                <img src="assets/artworks/pajaros-y-eclipse.jpg" alt="Dibujo de un gran pájaro negro, líneas pálidas y un pequeño eclipse" data-work-alt="pajaros-y-eclipse" loading="lazy" decoding="async" />
+              </span>
+              <span class="work__caption">
+                <span class="work__number">12 / 12</span>
+                <span class="work__name" data-work-title="pajaros-y-eclipse">Pájaros y eclipse</span>
+                <span class="work__facts">Dibujo</span>
+                <span class="work__action"><span data-i18n="openWork">Ampliar</span><span aria-hidden="true">↗</span></span>
+              </span>
+            </a>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <dialog class="artwork-dialog" aria-labelledby="artwork-dialog-title">
+      <div class="artwork-dialog__toolbar">
+        <span class="artwork-dialog__counter" aria-live="polite">01 / 12</span>
+        <button class="artwork-dialog__close" type="button"><span data-i18n="close">Cerrar</span><span aria-hidden="true">×</span></button>
+      </div>
+      <div class="artwork-dialog__layout">
+        <div class="artwork-dialog__visual">
+          <div class="artwork-dialog__stage"><img alt="" decoding="async" /></div>
+          <div class="artwork-dialog__browse" role="group" aria-label="Navegar por las obras" data-aria-i18n="viewerNavigation">
+            <button type="button" class="artwork-dialog__previous"><span aria-hidden="true">←</span><span data-i18n="previous">Anterior</span></button>
+            <button type="button" class="artwork-dialog__next"><span data-i18n="next">Siguiente</span><span aria-hidden="true">→</span></button>
+          </div>
+        </div>
+        <div class="artwork-dialog__content">
+          <p class="overline artwork-dialog__category" data-dialog-category>Obra / José María Sasieta</p>
+          <h2 id="artwork-dialog-title" aria-live="polite"></h2>
+          <p class="artwork-dialog__facts"><span data-dialog-medium></span><span aria-hidden="true">·</span><span data-dialog-dimensions></span></p>
+          <p class="artwork-dialog__description" data-dialog-description></p>
+          <div class="artwork-dialog__actions">
+            <a class="artwork-dialog__inquiry" href="mailto:laukala@laukala.es" data-umami-event="Artwork inquiry"><span data-i18n="inquire">Escribir sobre esta obra</span><span aria-hidden="true">↗</span></a>
+            <a class="artwork-dialog__page" href="es/obra/paisaje.html"><span data-i18n="viewPage">Ver la página de la obra</span><span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <footer class="site-footer shell">
+      <span>José María Sasieta</span>
+      <span data-i18n="footerPractice">Pintura · Dibujo · Escultura</span>
+      <span>© 2026</span>
+    </footer>
+
+  </body>
+</html>
